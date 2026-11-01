@@ -1,100 +1,112 @@
-<html ng-app="myApp">
+<html>
     <head>
         <meta charset="utf-8">
         <title>電Ⅾコミックスクリプト</title>
-        <link rel="stylesheet" href="./js/jquery-ui.min.css">
-        <script src="./js/jquery.js"></script>
-        <script src="./js/jquery-ui.min.js"></script>
-        <script src="./js/angular.min.js"></script>
-        <script>
-            $( function() {
-                $( document ).tooltip({
-                    content:function(){
-                        return this.getAttribute("title");
-                    }
-                });
-            } );
-        </script>
+        <script src="./js/safeHtml.js"></script>
+        <script src="./js/cmd.js"></script>
+        <script defer src="./js/script.js"></script>
+        <style>
+            :root {
+                color-scheme: light dark;
+            }
+            table {
+                border-collapse: separate;
+                border-spacing: 2px;
+                border: 1px solid #A8A8A8;
+            }
+            table th,
+            table td {
+                border: 1px inset #545454;
+            }
+
+            .rail-container {
+                width: 1200px;
+                padding-bottom: 10px;
+                overflow: auto;
+            }
+
+            .comicTitle {
+                min-width: 90px;
+            }
+            .comicList {
+                padding-left: 12px;
+                padding-right: 12px;
+                text-align: center;
+                min-width: 60px;
+            }
+            .comicList.comic-num {
+                cursor: pointer;
+                color: #2563EB;
+                text-decoration: underline;
+            }
+            .comicList.comic-num.active {
+                background-color: #FFD700;
+            }
+
+            .scriptList {
+                padding-left: 12px;
+                padding-right: 12px;
+                text-align: center;
+                min-width: 50px;
+            }
+            .cmd-property {
+                cursor: pointer;
+                color: #2563EB;
+                text-decoration: underline;
+            }
+
+            .railListContainer {
+                position: fixed;
+                right: 10px;
+                top: 10px;
+            }
+
+            #custom-tooltip {
+                position: absolute;
+                padding: 8px 12px;
+                border: 1px solid light-dark(#121212, #ffffff);
+                background-color: light-dark(#ffffff, #121212);
+                border-radius: 4px;
+                font-size: 14px;
+                white-space: pre-line;
+                pointer-events: none;
+            }
+
+            .hidden-tooltip {
+                visibility: hidden;
+                opacity: 0;
+                transform: translateY(15px);
+                transition: opacity 0.25s ease-out, transform 0.25s ease-out;
+            }
+            .hidden-tooltip.active {
+                visibility: visible;
+                opacity: 1;
+                transform: translateY(0);
+            }
+        </style>
     </head>
-    <style>
-        .comicList {
-            padding-left: 12px;
-            padding-right: 12px;
-            text-align: center;
-        }
-        .comicTitle {
-            min-width: 90px;
-        }
-        .comicList.comic-num {
-            cursor: pointer;
-            color: blue;
-            text-decoration: underline;
-        }
-        .scriptList {
-            padding-left: 12px;
-            padding-right: 12px;
-            text-align: center;
-        }
-        .rail-container {
-            width: 1000px;
-            overflow: auto;
-        }
-        .cmd-property {
-            cursor: pointer;
-            color: blue;
-            text-decoration: underline;
-        }
-        .active {
-            background-color: yellow;
-        }
-        div.ui-tooltip {
-            max-width: 400px;
-        }
-    </style>
-    <body ng-controller="myCtrl">
-        <div class="rail-container">
-            <table id="railNo" border="1">
-                <tr>
-                    <th colspan="{{comicList.num.length+1}}">{{selectFile}}</th>
-                </tr>
-                <tr>
-                    <th colspan="{{comicList.num.length+1}}"><a ng-href="{{pdfFileUrl}}" target="_blank">PDFファイルで流れを見る</a></th>
-                </tr>
-                <tr>
-                    <th class="comicTitle">COMIC</th>
-                    <td ng-repeat="num in comicList.num track by $index" ng-click="updateScript(num, $event)" class="comicList comic-num">{{num | numberFixedLen:3}}</td>
-                </tr>
-                <tr>
-                    <th class="comicTitle">タイプ</th>
-                    <td ng-repeat="type in comicList.type track by $index" class="comicList">{{type}}</td>
-                </tr>
-                <tr>
-                    <th class="comicTitle">レール番号</th>
-                    <td ng-repeat="railNo in comicList.railNo track by $index" class="comicList">{{railNo}}</td>
-                </tr>
-            </table>
-        </div>
-        <br>
-        <div>
-            <table id="script" border="1">
-                <tr ng-repeat="cmdList in selectScript track by $index">
-                    <td ng-repeat="cmd in cmdList track by $index" class="scriptList">
-                        <div ng-if="cmd.property != ''" title="{{cmd.property}}" class="cmd-property">
-                            {{cmd.info}}
-                        </div>
-                        <div ng-if="cmd.property == ''">
-                            {{cmd.info}}
-                        </div>
-                    </td>
-                </tr>
-            </table>
-        </div>
-        <div style="position: fixed; right: 10px; top: 10px;">
-            <select id="select" ng-model="obj" ng-options="rail.name for rail in railList track by rail.path" ng-change="updateFile(obj.path)">
-                <option value="" disabled>レールファイルを選択</option>
-            </select>
-        </div>
+    <body>
+        <main>
+            <article>
+                <section class="rail-container">
+                    <table id="railNo"></table>
+                </section>
+            </article>
+            <br>
+            <article>
+                <section>
+                    <table id="script"></table>
+                    <div id="custom-tooltip" class="hidden-tooltip"></div>
+                </section>
+            </article>
+            <article class="railListContainer">
+                <select id="select">
+                    <option disabled data-series="LS" selected>レールファイルを選択</option>
+                </select>
+            </article>
+            <section>
+                <div id="errorDiv" style="white-space: pre-wrap;"></div>
+            </section>
+        </main>
     </body>
-    <script src="./js/cmd.js"></script>
-    <script src="./js/script.js"></script>
 </html>
