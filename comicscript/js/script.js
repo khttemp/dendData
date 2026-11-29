@@ -132,10 +132,17 @@ const railInfoList = {}
 const fvtList = {}
 
 async function readTextFile(path) {
+    const cacheName = 'script-cache-v1';
+
     try {
-        const res = await fetch(path);
-        if (!res.ok) {
-            throw new Error(`${path} パス読込エラー(status: ${res.status})。リフレッシュしてください`);
+        const cache = await caches.open(cacheName);
+        let res = await cache.match(path);
+        if (!res) {
+            res = await fetch(path);
+            if (!res.ok) {
+                throw new Error(`${path} パス読込エラー(status: ${res.status})。リフレッシュしてください`);
+            }
+            await cache.put(path, res.clone())
         }
         return await res.text();
     } catch (error) {
