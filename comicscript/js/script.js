@@ -132,7 +132,7 @@ const railInfoList = {}
 const fvtList = {}
 
 async function readFile(path, type="text") {
-    const cacheName = 'script-cache-v1';
+    const cacheName = 'script-cache-v2';
 
     try {
         const cache = await caches.open(cacheName);
