@@ -3,8 +3,8 @@ bin/
 smf/
 makeCmdJson/*.json
 makeCmdJson/*.ini
-makeComicTxt/*/*_comic.txt
-makeComicTxt/*/*.ini
+makeComicJson/*/*_comic.json
+makeComicJson/*/*.ini
 mdl/make
 makeGraph/*/*.pdf
 makeGraph/*/*.ini

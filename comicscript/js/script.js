@@ -131,7 +131,7 @@ const typeDict = {
 const railInfoList = {}
 const fvtList = {}
 
-async function readTextFile(path) {
+async function readFile(path, type="text") {
     const cacheName = 'script-cache-v1';
 
     try {
@@ -144,7 +144,11 @@ async function readTextFile(path) {
             }
             await cache.put(path, res.clone())
         }
-        return await res.text();
+        if (type == "json") {
+            return await res.json();
+        } else {
+            return await res.text();
+        }
     } catch (error) {
         throw error;
     }
@@ -153,13 +157,13 @@ async function readTextFile(path) {
 async function processRailList() {
     try {
         const railListPath = "./RAILList.txt";
-        const railListText = await readTextFile(railListPath);
+        const railListText = await readFile(railListPath);
         const allRailPathList = railListText.split('\n')
                             .map(path => path.trim())
                             .filter(path => path !== "");
         for (const path of allRailPathList) {
-            const text = await readTextFile(path);
-            makeRailList(path, text);
+            const jsonContent = await readFile(path, "json");
+            makeRailList(path, jsonContent);
         }
     } catch (error) {
         writeError(error.stack);
@@ -167,7 +171,7 @@ async function processRailList() {
     }
 }
 
-function makeRailList(path, text) {
+function makeRailList(path, jsonContent) {
     const fileSplitList = path.split(/[\\/]/);
     const filename = fileSplitList[fileSplitList.length - 1];
     const basename = filename.split("_")[0];
@@ -175,7 +179,7 @@ function makeRailList(path, text) {
     const pdfPath = `./graph/${series}/${basename}.pdf`;
 
     const info = {}
-    info["railInfo"] = setRailInfo(series, text);
+    info["railInfo"] = setRailInfo(series, jsonContent);
     info["series"] = series
     info["trainIndexList"] = trainIndexList[series];
     info["pdfPath"] = pdfPath;
@@ -184,7 +188,7 @@ function makeRailList(path, text) {
     makeRailOption(basename, series);
 }
 
-function setRailInfo(series, text) {
+function setRailInfo(series, jsonInfoList) {
     const railInfo = {}
     railInfo["comicList"] = {
         "num": [],
@@ -194,56 +198,31 @@ function setRailInfo(series, text) {
     railInfo["scriptList"] = {}
     railInfo["headerInfoList"] = {}
 
-    const railTextList = text.split('\n')
-                        .map(path => path.trim())
-                        .filter(path => path !== "");
-
     let comicNum = 0;
-    let cmdList = []
-    for (let i = 0; i < railTextList.length; i++) {
-        // \tで分ける
-        const cols = railTextList[i].split("\t");
-        // comic scriptのタイトル行
-        if (cols[0] == "comicTitle") {
-            comicNum = cols[1];
-            railInfo["comicList"]["num"].push(cols[1]);
-            railInfo["comicList"]["type"].push(cols[2]);
-            railInfo["comicList"]["railNo"].push(cols[3]);
-            railInfo["scriptList"][comicNum] = [];
-            railInfo["headerInfoList"][comicNum] = {};
-            railInfo["headerInfoList"][comicNum]["imgList"] = [];
-            railInfo["headerInfoList"][comicNum]["seList"] = [];
-            railInfo["headerInfoList"][comicNum]["bgmList"] = [];
-        }
-        // imgListの場合
-        else if (cols[0] == "imgList") {
-            for (let j = 1; j < cols.length; j++) {
-                railInfo["headerInfoList"][comicNum]["imgList"].push(cols[j]);
-            }
-        }
-        // seListの場合
-        else if (cols[0] == "seList") {
-            for (let j = 1; j < cols.length; j++) {
-                railInfo["headerInfoList"][comicNum]["seList"].push(cols[j]);
-            }
-        }
-        // bgmListの場合
-        else if (cols[0] == "bgmList") {
-            for (let j = 1; j < cols.length; j++) {
-                railInfo["headerInfoList"][comicNum]["bgmList"].push(cols[j]);
-            }
-        }
-        // その他はコミックスクリプト
-        else {
-            for (let j = 0; j < cols.length; j++) {
-                cmdList.push({
-                    "info":cols[j],
-                    "numberMeaning":setNumerMeaning(series, trainIndexList[series], railInfo["headerInfoList"], comicNum, cols, cols[0], j)
+    for (const jsonInfo of jsonInfoList) {
+        comicNum = jsonInfo["scriptNum"];
+        railInfo["comicList"]["num"].push(jsonInfo["scriptNum"]);
+        railInfo["comicList"]["type"].push(jsonInfo["scriptType"]);
+        railInfo["comicList"]["railNo"].push(jsonInfo["waitRail"]);
+        railInfo["scriptList"][comicNum] = [];
+        railInfo["headerInfoList"][comicNum] = {};
+        railInfo["headerInfoList"][comicNum]["imgList"] = jsonInfo["imgList"];
+        railInfo["headerInfoList"][comicNum]["seList"] = jsonInfo["seList"];
+        railInfo["headerInfoList"][comicNum]["bgmList"] = jsonInfo["bgmList"];
+
+        // コミックスクリプト
+        const cmdList = []
+        for (const comicCmdInfo of jsonInfo["comicCmdList"]) {
+            const cmdInfo = []
+            for (let j = 0; j < comicCmdInfo.length; j++) {
+                cmdInfo.push({
+                    "info":comicCmdInfo[j],
+                    "numberMeaning":setNumerMeaning(series, trainIndexList[series], railInfo["headerInfoList"], comicNum, comicCmdInfo, comicCmdInfo[0], j)
                 });
             }
-            railInfo["scriptList"][comicNum].push(cmdList);
-            cmdList = []
+            cmdList.push(cmdInfo)
         }
+        railInfo["scriptList"][comicNum] = cmdList;
     }
     return railInfo;
 }
@@ -298,7 +277,7 @@ function setNumerMeaning(series, trainList, headerInfoList, comicNum, cmdList, c
 
 async function processFvt() {
     const fvtPath = "./fvt.txt";
-    const fvtText = await readTextFile(fvtPath);
+    const fvtText = await readFile(fvtPath);
     setFvtInfo(fvtText);
 }
 
@@ -330,7 +309,7 @@ function makeComicNumTable(railNum) {
         <th colspan="${comicNumCount + 1}"><a href="${railInfo.pdfPath}" target="_blank">PDFファイルで流れを見る</a></th>
     `;
     const numData = railInfo.railInfo.comicList.num.map(num => safeHtml`
-        <td class="comicList comic-num" onclick="setScriptTable(${num}, this)">${num.padStart(3, "0")}</td>
+        <td class="comicList comic-num" onclick="setScriptTable(${num}, this)">${String(num).padStart(3, "0")}</td>
     `);
     const typeData = railInfo.railInfo.comicList.type.map(type => safeHtml`
         <td class="comicList">${typeDict[type]}</td>
@@ -374,6 +353,7 @@ function createScriptTable(num, element) {
     const railNum = select.value;
     const railInfo = railInfoList[railNum];
     const scriptInfoList = railInfo.railInfo.scriptList[num];
+    console.log(scriptInfoList)
     const dataRows = scriptInfoList.map(scriptInfo => {
         const dataRow = scriptInfo.map((cmd, index) =>
             index == 0 ?
