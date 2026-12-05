@@ -1,0 +1,328 @@
+{
+    "binName": "RS/KQ_HONSEN.bin",
+    "imgList": [],
+    "smfList": [
+        "D3_SKYDOOM.smf",
+        "SIGNAL_CHIKA.smf"
+    ],
+    "wavList": [],
+    "data": {
+        "0-0": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    60,
+                    "Length_End",
+                    1500.0
+                ]
+            ],
+            "usedList": [
+                "KQ_HONSEN.bin-【init [0-0]】",
+                "KQ_HONSEN.bin-【next [0-0]】",
+                "KQ_HONSEN.bin-【next [0-3]】",
+                "KQ_HONSEN.bin-【next [1-0]】"
+            ],
+            "usedFlag": true
+        },
+        "0-1": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_OBJ_FOG_NO",
+                    0.0
+                ],
+                [
+                    0,
+                    "SKY_DOME"
+                ],
+                [
+                    0,
+                    "CREATE_INDEX",
+                    6.0
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    0.0,
+                    "YAKEI1"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    1.0,
+                    "YAKEI2"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    2.0,
+                    "BILL_0"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    3.0,
+                    "BILL_1"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    4.0,
+                    "BILL_IN"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    5.0,
+                    "BILL_IN2"
+                ],
+                [
+                    0,
+                    "CREATE_MESH_INDEX",
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_MESH_INDEX",
+                    0.0,
+                    7.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "CREATE_MAT_ALPHA_INTERLIST",
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_MAT_ALPHA",
+                    0.0,
+                    0.0,
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    2.0,
+                    -40.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    4.0,
+                    -50.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    5.0,
+                    -5.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "CNG_ANIME",
+                    0.0,
+                    4.0
+                ]
+            ],
+            "usedList": [
+                "RAIL310.BIN-【BIN_ANIME [0-1]】"
+            ],
+            "usedFlag": true
+        },
+        "0-2": {
+            "delay": 600,
+            "nextSection": "0-2",
+            "scriptList": [],
+            "usedList": [
+                "KQ_HONSEN.bin-【next [0-1]】",
+                "KQ_HONSEN.bin-【next [0-2]】",
+                "KQ_HONSEN.bin-【next [0-4]】",
+                "KQ_HONSEN.bin-【next [0-5]】",
+                "KQ_HONSEN.bin-【next [0-6]】",
+                "KQ_HONSEN.bin-【next [0-7]】",
+                "KQ_HONSEN.bin-【next [0-8]】"
+            ],
+            "usedFlag": true
+        },
+        "0-3": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_OBJ_FOG_NO",
+                    0.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    1.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "F00"
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-4": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "SET_MAT_ALPHA",
+                    0.0,
+                    0.0,
+                    0.0,
+                    15.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "RESTART_MESH_LIST",
+                    0.0,
+                    3.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-5": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "SET_MAT_ALPHA",
+                    0.0,
+                    0.0,
+                    1.0,
+                    15.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "RESTART_MESH_LIST",
+                    0.0,
+                    3.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-6": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    4.0,
+                    -90.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    5.0,
+                    -5.0,
+                    180.0,
+                    7.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-7": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    4.0,
+                    -70.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    5.0,
+                    -5.0,
+                    180.0,
+                    7.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-8": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    4.0,
+                    -50.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    5.0,
+                    -5.0,
+                    180.0,
+                    7.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "1-0": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    1.0,
+                    0.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        }
+    }
+}

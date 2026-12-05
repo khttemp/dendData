@@ -1,0 +1,2809 @@
+{
+    "binName": "LS/SCENE3DOBJ.bin",
+    "imgList": [],
+    "smfList": [
+        "humi_ani_l.smf",
+        "humi_ani_l_short.smf",
+        "signal_yokoku.smf",
+        "signal_blue.smf",
+        "car_stop.smf",
+        "signal_chu.smf",
+        "sky.smf",
+        "mount.smf",
+        "k_gomi.smf",
+        "k_gomi01.smf",
+        "k_gomi02.smf",
+        "k_gomi03.smf",
+        "k_gomi04.smf",
+        "k_gomi05.smf",
+        "k_gomi06.smf",
+        "k_gomi07.smf",
+        "k_gomi08.smf",
+        "k_gomi09.smf",
+        "k_gomi10.smf",
+        "k_gomi11.smf",
+        "bomb.smf",
+        "smoke.smf",
+        "mine00.smf",
+        "mine01.smf",
+        "mine02.smf",
+        "mine03.smf",
+        "mine04.smf",
+        "koui00.smf",
+        "koui01.smf",
+        "koui02.smf",
+        "koui03.smf",
+        "koui04.smf",
+        "koui05.smf",
+        "koui06.smf",
+        "koui07.smf",
+        "koui08.smf",
+        "to_kigyo.smf",
+        "to_higashi.smf",
+        "k_joshi.smf",
+        "ota_n_00.smf",
+        "ota_n_01.smf",
+        "ota_n_02.smf",
+        "ota_n_03.smf",
+        "ota_n_04.smf",
+        "ota_n_05.smf",
+        "ota_n_06.smf",
+        "ota_n_07.smf",
+        "ota_n_08.smf",
+        "ota_n_09.smf",
+        "ota_n_10.smf",
+        "ota_d_00.smf",
+        "ota_d_01.smf",
+        "ota_d_02.smf",
+        "ota_d_03.smf",
+        "ota_d_04.smf",
+        "ota_d_05.smf",
+        "ota_d_06.smf",
+        "ota_d_07.smf",
+        "ota_d_08.smf",
+        "ota_d_09.smf",
+        "ota_d_10.smf"
+    ],
+    "wavList": [
+        "clash00.wav",
+        "BOMB.wav",
+        "HIMEI01.wav",
+        "gumo00.wav",
+        "gumo01.wav",
+        "gumo02.wav",
+        "gumo03.wav",
+        "gumo04.wav",
+        "gumo05.wav",
+        "gumo06.wav",
+        "gumo07.wav",
+        "gumo08.wav",
+        "gumo09.wav",
+        "gumo10.wav",
+        "gumo11.wav",
+        "gumo12.wav",
+        "gumo13.wav",
+        "gumo14.wav",
+        "HIT.WAV"
+    ],
+    "data": {
+        "0-0": {
+            "delay": 1,
+            "nextSection": "0-6",
+            "scriptList": [],
+            "usedList": [
+                "SCENE3DOBJ.bin-【init [0-0]】"
+            ],
+            "usedFlag": true
+        },
+        "0-1": {
+            "delay": 1,
+            "nextSection": "0-3",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    0.0
+                ],
+                [
+                    0,
+                    "PlayAnime",
+                    0.0,
+                    -1.0
+                ]
+            ],
+            "usedList": [
+                "SMF[2Rail50_Humikiri.smf]-【ANIME [0-1]】"
+            ],
+            "usedFlag": true
+        },
+        "0-2": {
+            "delay": 1,
+            "nextSection": "0-4",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    1.0
+                ],
+                [
+                    0,
+                    "PlayAnime",
+                    0.0,
+                    -1.0
+                ]
+            ],
+            "usedList": [
+                "SMF[2Rail25_Humikiri.smf]-【ANIME [0-2]】",
+                "SMF[humikiri_kyo.smf]-【ANIME [0-2]】",
+                "SMF[k_humikiri25_0.smf]-【ANIME [0-2]】",
+                "SMF[k_humikiri25_1.smf]-【ANIME [0-2]】",
+                "SMF[k_kujoyama_st.smf]-【ANIME [0-2]】",
+                "SMF[k_misasagi.smf]-【ANIME [0-2]】"
+            ],
+            "usedFlag": true
+        },
+        "0-3": {
+            "delay": 60,
+            "nextSection": "0-3",
+            "scriptList": [
+                [
+                    0,
+                    "ShowMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    30,
+                    "ShowMesh",
+                    5.0
+                ],
+                [
+                    30,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    60,
+                    "Length_End",
+                    800.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【next [0-1]】",
+                "SCENE3DOBJ.bin-【next [0-3]】"
+            ],
+            "usedFlag": true
+        },
+        "0-4": {
+            "delay": 60,
+            "nextSection": "0-4",
+            "scriptList": [
+                [
+                    0,
+                    "ShowMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    30,
+                    "ShowMesh",
+                    5.0
+                ],
+                [
+                    30,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    60,
+                    "Length_End",
+                    800.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【next [0-2]】",
+                "SCENE3DOBJ.bin-【next [0-4]】",
+                "SCENE3DOBJ.bin-【next [0-10]】"
+            ],
+            "usedFlag": true
+        },
+        "0-5": {
+            "delay": 1,
+            "nextSection": "0-8",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.48_0-【ANIME [0-5]】",
+                "RAIL_NO.62_0-【ANIME [0-5]】",
+                "RAIL_NO.152_0-【ANIME [0-5]】",
+                "RAIL_NO.164_1-【ANIME [0-5]】",
+                "RAIL_NO.193_0-【ANIME [0-5]】",
+                "RAIL_NO.345_0-【ANIME [0-5]】",
+                "RAIL_NO.348_0-【ANIME [0-5]】",
+                "RAIL_NO.350_0-【ANIME [0-5]】",
+                "RAIL_NO.361_0-【ANIME [0-5]】",
+                "RAIL_NO.506_0-【ANIME [0-5]】",
+                "RAIL_NO.508_0-【ANIME [0-5]】",
+                "RAIL_NO.515_0-【ANIME [0-5]】",
+                "RAIL_NO.533_0-【ANIME [0-5]】",
+                "RAIL_NO.536_0-【ANIME [0-5]】",
+                "RAIL_NO.552_0-【ANIME [0-5]】"
+            ],
+            "usedFlag": true
+        },
+        "0-6": {
+            "delay": 60,
+            "nextSection": "0-6",
+            "scriptList": [
+                [
+                    60,
+                    "Length_End",
+                    1200.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【next [0-0]】",
+                "SCENE3DOBJ.bin-【next [0-6]】",
+                "SCENE3DOBJ.bin-【next [0-20]】"
+            ],
+            "usedFlag": true
+        },
+        "0-7": {
+            "delay": 1,
+            "nextSection": "0-8",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    2.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.31_0-【ANIME [0-7]】",
+                "RAIL_NO.40_0-【ANIME [0-7]】",
+                "RAIL_NO.43_0-【ANIME [0-7]】",
+                "RAIL_NO.53_0-【ANIME [0-7]】",
+                "RAIL_NO.67_0-【ANIME [0-7]】",
+                "RAIL_NO.75_0-【ANIME [0-7]】",
+                "RAIL_NO.79_0-【ANIME [0-7]】",
+                "RAIL_NO.86_0-【ANIME [0-7]】",
+                "RAIL_NO.93_0-【ANIME [0-7]】",
+                "RAIL_NO.99_0-【ANIME [0-7]】",
+                "RAIL_NO.103_0-【ANIME [0-7]】",
+                "RAIL_NO.116_0-【ANIME [0-7]】",
+                "RAIL_NO.119_0-【ANIME [0-7]】",
+                "RAIL_NO.122_0-【ANIME [0-7]】",
+                "RAIL_NO.129_1-【ANIME [0-7]】",
+                "RAIL_NO.132_1-【ANIME [0-7]】",
+                "RAIL_NO.137_1-【ANIME [0-7]】",
+                "RAIL_NO.141_0-【ANIME [0-7]】",
+                "RAIL_NO.149_0-【ANIME [0-7]】",
+                "RAIL_NO.155_0-【ANIME [0-7]】",
+                "RAIL_NO.160_0-【ANIME [0-7]】",
+                "RAIL_NO.190_0-【ANIME [0-7]】",
+                "RAIL_NO.311_0-【ANIME [0-7]】",
+                "RAIL_NO.317_0-【ANIME [0-7]】",
+                "RAIL_NO.502_0-【ANIME [0-7]】",
+                "RAIL_NO.512_0-【ANIME [0-7]】",
+                "RAIL_NO.518_0-【ANIME [0-7]】",
+                "RAIL_NO.522_0-【ANIME [0-7]】",
+                "RAIL_NO.526_0-【ANIME [0-7]】",
+                "RAIL_NO.546_0-【ANIME [0-7]】",
+                "RAIL_NO.630_0-【ANIME [0-7]】"
+            ],
+            "usedFlag": true
+        },
+        "0-8": {
+            "delay": 40,
+            "nextSection": "0-8",
+            "scriptList": [
+                [
+                    0,
+                    "ShowMesh",
+                    2.0
+                ],
+                [
+                    20,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    40,
+                    "Length_End",
+                    800.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【next [0-5]】",
+                "SCENE3DOBJ.bin-【next [0-7]】",
+                "SCENE3DOBJ.bin-【next [0-8]】"
+            ],
+            "usedFlag": true
+        },
+        "0-9": {
+            "delay": 1,
+            "nextSection": "0-12",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    3.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.644_0-【ANIME [0-9]】",
+                "RAIL_NO.657_0-【ANIME [0-9]】"
+            ],
+            "usedFlag": true
+        },
+        "0-10": {
+            "delay": 1,
+            "nextSection": "0-4",
+            "scriptList": [],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-11": {
+            "delay": 1,
+            "nextSection": "0-12",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    5.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    7.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    8.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    9.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    10.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    11.0
+                ],
+                [
+                    0,
+                    "SET_MT_NONE"
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.412_0-【ANIME [0-11]】",
+                "RAIL_NO.444_0-【ANIME [0-11]】",
+                "RAIL_NO.466_0-【ANIME [0-11]】"
+            ],
+            "usedFlag": true
+        },
+        "0-12": {
+            "delay": 60,
+            "nextSection": "0-12",
+            "scriptList": [
+                [
+                    60,
+                    "Length_End",
+                    800.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【next [0-9]】",
+                "SCENE3DOBJ.bin-【next [0-11]】",
+                "SCENE3DOBJ.bin-【next [0-12]】",
+                "SCENE3DOBJ.bin-【next [0-13]】",
+                "SCENE3DOBJ.bin-【next [0-14]】",
+                "SCENE3DOBJ.bin-【next [0-15]】",
+                "SCENE3DOBJ.bin-【next [0-16]】",
+                "SCENE3DOBJ.bin-【next [0-17]】",
+                "SCENE3DOBJ.bin-【next [0-23]】",
+                "SCENE3DOBJ.bin-【next [0-24]】"
+            ],
+            "usedFlag": true
+        },
+        "0-13": {
+            "delay": 1,
+            "nextSection": "0-12",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    5.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    7.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    8.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    9.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    10.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    11.0
+                ],
+                [
+                    0,
+                    "SET_MT_NONE"
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.115_1-【ANIME [0-13]】",
+                "RAIL_NO.192_1-【ANIME [0-13]】",
+                "RAIL_NO.270_0-【ANIME [0-13]】",
+                "RAIL_NO.282_0-【ANIME [0-13]】",
+                "RAIL_NO.293_0-【ANIME [0-13]】",
+                "RAIL_NO.151_0-【ANIME [0-13]】",
+                "RAIL_NO.174_0-【ANIME [0-13]】",
+                "RAIL_NO.255_0-【ANIME [0-13]】",
+                "RAIL_NO.276_0-【ANIME [0-13]】",
+                "RAIL_NO.303_0-【ANIME [0-13]】",
+                "RAIL_NO.337_2-【ANIME [0-13]】"
+            ],
+            "usedFlag": true
+        },
+        "0-14": {
+            "delay": 1,
+            "nextSection": "0-12",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    5.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    7.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    8.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    9.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    10.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    11.0
+                ],
+                [
+                    0,
+                    "SET_MT_NONE"
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.319_1-【ANIME [0-14]】"
+            ],
+            "usedFlag": true
+        },
+        "0-15": {
+            "delay": 1,
+            "nextSection": "0-12",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    5.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    7.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    8.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    9.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    10.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    11.0
+                ],
+                [
+                    0,
+                    "SET_MT_NONE"
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.27_0-【ANIME [0-15]】",
+                "RAIL_NO.258_0-【ANIME [0-15]】",
+                "RAIL_NO.326_0-【ANIME [0-15]】",
+                "RAIL_NO.336_1-【ANIME [0-15]】",
+                "RAIL_NO.344_0-【ANIME [0-15]】",
+                "RAIL_NO.349_0-【ANIME [0-15]】",
+                "RAIL_NO.360_1-【ANIME [0-15]】",
+                "RAIL_NO.368_0-【ANIME [0-15]】",
+                "RAIL_NO.376_0-【ANIME [0-15]】",
+                "RAIL_NO.493_1-【ANIME [0-15]】",
+                "RAIL_NO.501_0-【ANIME [0-15]】",
+                "RAIL_NO.524_0-【ANIME [0-15]】",
+                "RAIL_NO.535_0-【ANIME [0-15]】",
+                "RAIL_NO.564_1-【ANIME [0-15]】",
+                "RAIL_NO.570_0-【ANIME [0-15]】",
+                "RAIL_NO.584_0-【ANIME [0-15]】",
+                "RAIL_NO.606_0-【ANIME [0-15]】",
+                "RAIL_NO.614_0-【ANIME [0-15]】",
+                "RAIL_NO.621_0-【ANIME [0-15]】",
+                "RAIL_NO.637_0-【ANIME [0-15]】",
+                "RAIL_NO.664_0-【ANIME [0-15]】"
+            ],
+            "usedFlag": true
+        },
+        "0-16": {
+            "delay": 1,
+            "nextSection": "0-12",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    5.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    7.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    8.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    9.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    10.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    11.0
+                ],
+                [
+                    0,
+                    "SET_MT_NONE"
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.202_0-【ANIME [0-16]】"
+            ],
+            "usedFlag": true
+        },
+        "0-17": {
+            "delay": 1,
+            "nextSection": "0-12",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    5.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    7.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    8.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    9.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    10.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    11.0
+                ],
+                [
+                    0,
+                    "SET_MT_NONE"
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.158_0-【ANIME [0-17]】",
+                "RAIL_NO.170_0-【ANIME [0-17]】",
+                "RAIL_NO.174_0-【ANIME [0-17]】",
+                "RAIL_NO.202_1-【ANIME [0-17]】",
+                "RAIL_NO.224_0-【ANIME [0-17]】",
+                "RAIL_NO.229_0-【ANIME [0-17]】",
+                "RAIL_NO.237_0-【ANIME [0-17]】",
+                "RAIL_NO.299_0-【ANIME [0-17]】",
+                "RAIL_NO.307_0-【ANIME [0-17]】",
+                "RAIL_NO.426_0-【ANIME [0-17]】",
+                "RAIL_NO.437_0-【ANIME [0-17]】",
+                "RAIL_NO.460_0-【ANIME [0-17]】",
+                "RAIL_NO.544_0-【ANIME [0-17]】",
+                "RAIL_NO.628_0-【ANIME [0-17]】",
+                "RAIL_NO.669_0-【ANIME [0-17]】",
+                "RAIL_NO.677_0-【ANIME [0-17]】"
+            ],
+            "usedFlag": true
+        },
+        "0-18": {
+            "delay": 1,
+            "nextSection": "0-19",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    6.0
+                ],
+                [
+                    0,
+                    "SKY_DOME"
+                ]
+            ],
+            "usedList": [
+                "RAIL001.BIN-【BIN_ANIME [0-18]】",
+                "RAIL002.BIN-【BIN_ANIME [0-18]】",
+                "RAIL003.BIN-【BIN_ANIME [0-18]】",
+                "RAIL004.BIN-【BIN_ANIME [0-18]】",
+                "RAIL005.BIN-【BIN_ANIME [0-18]】",
+                "RAIL006.BIN-【BIN_ANIME [0-18]】",
+                "RAIL007.BIN-【BIN_ANIME [0-18]】",
+                "RAIL008.BIN-【BIN_ANIME [0-18]】",
+                "RAIL010.BIN-【BIN_ANIME [0-18]】",
+                "RAIL011.BIN-【BIN_ANIME [0-18]】",
+                "RAIL012.BIN-【BIN_ANIME [0-18]】",
+                "RAIL013.BIN-【BIN_ANIME [0-18]】",
+                "RAIL020.BIN-【BIN_ANIME [0-18]】",
+                "RAIL021.BIN-【BIN_ANIME [0-18]】",
+                "RAIL022.BIN-【BIN_ANIME [0-18]】"
+            ],
+            "usedFlag": true
+        },
+        "0-19": {
+            "delay": 600,
+            "nextSection": "0-19",
+            "scriptList": [],
+            "usedList": [
+                "SCENE3DOBJ.bin-【next [0-18]】",
+                "SCENE3DOBJ.bin-【next [0-19]】"
+            ],
+            "usedFlag": true
+        },
+        "0-20": {
+            "delay": 1,
+            "nextSection": "0-6",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    5.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    7.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    8.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    9.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    10.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    11.0
+                ],
+                [
+                    0,
+                    "SET_MT_NONE"
+                ]
+            ],
+            "usedList": [
+                "SMF[hankyu_taimen_st.smf]-【ANIME [0-20]】",
+                "RAIL_NO.179_0-【ANIME [0-20]】",
+                "RAIL_NO.310_0-【ANIME [0-20]】",
+                "RAIL_NO.551_0-【ANIME [0-20]】",
+                "RAIL_NO.594_0-【ANIME [0-20]】",
+                "RAIL_NO.634_0-【ANIME [0-20]】"
+            ],
+            "usedFlag": true
+        },
+        "0-21": {
+            "delay": 1,
+            "nextSection": "0-22",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    5.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    7.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    8.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    9.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    10.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    11.0
+                ],
+                [
+                    0,
+                    "SET_MT_NONE"
+                ]
+            ],
+            "usedList": [
+                "SMF[takara_st.smf]-【ANIME [0-21]】",
+                "SMF[takara_st_uv.smf]-【ANIME [0-21]】"
+            ],
+            "usedFlag": true
+        },
+        "0-22": {
+            "delay": 1,
+            "nextSection": "0-22",
+            "scriptList": [
+                [
+                    0,
+                    "IsStart",
+                    0.0,
+                    23.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【next [0-21]】",
+                "SCENE3DOBJ.bin-【next [0-22]】"
+            ],
+            "usedFlag": true
+        },
+        "0-23": {
+            "delay": 1,
+            "nextSection": "0-12",
+            "scriptList": [
+                [
+                    0,
+                    "ShowMesh",
+                    7.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    9.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【IsStart [0-22]】"
+            ],
+            "usedFlag": true
+        },
+        "0-24": {
+            "delay": 1,
+            "nextSection": "0-12",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    4.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.235_100-【ANIME [0-24]】",
+                "RAIL_NO.235_300-【ANIME [0-24]】",
+                "RAIL_NO.457_100-【ANIME [0-24]】"
+            ],
+            "usedFlag": true
+        },
+        "0-25": {
+            "delay": 1,
+            "nextSection": "0-26",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    8.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.36_0-【ANIME [0-25]】",
+                "RAIL_NO.36_104-【ANIME [0-25]】"
+            ],
+            "usedFlag": true
+        },
+        "0-26": {
+            "delay": 1,
+            "nextSection": "0-26",
+            "scriptList": [
+                [
+                    0,
+                    "IS_TRAIN_HIT",
+                    3.0,
+                    5.0,
+                    3.0,
+                    0.0,
+                    27.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "Length_End",
+                    800.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【next [0-25]】",
+                "SCENE3DOBJ.bin-【next [0-26]】"
+            ],
+            "usedFlag": true
+        },
+        "0-27": {
+            "delay": 260,
+            "nextSection": "0-27",
+            "scriptList": [
+                [
+                    0,
+                    "PlaySE",
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    28.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    29.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    30.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    31.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    32.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    33.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    34.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    35.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    36.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    37.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    38.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "Set3DObj",
+                    9.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    3.0,
+                    5.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ],
+                [
+                    90,
+                    "START_COMIC",
+                    305.0
+                ],
+                [
+                    180,
+                    "Set3DObj",
+                    -1.0
+                ],
+                [
+                    180,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【IS_TRAIN_HIT [0-26]】",
+                "SCENE3DOBJ.bin-【next [0-27]】"
+            ],
+            "usedFlag": true
+        },
+        "0-28": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    10.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    3.0,
+                    5.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-27]】"
+            ],
+            "usedFlag": true
+        },
+        "0-29": {
+            "delay": 180,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    180.0
+                ],
+                [
+                    180,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-27]】",
+                "SCENE3DOBJ.bin-【next [0-28]】",
+                "SCENE3DOBJ.bin-【next [0-29]】",
+                "SCENE3DOBJ.bin-【next [0-30]】",
+                "SCENE3DOBJ.bin-【next [0-31]】",
+                "SCENE3DOBJ.bin-【next [0-32]】",
+                "SCENE3DOBJ.bin-【next [0-33]】",
+                "SCENE3DOBJ.bin-【next [0-34]】",
+                "SCENE3DOBJ.bin-【next [0-35]】",
+                "SCENE3DOBJ.bin-【next [0-36]】",
+                "SCENE3DOBJ.bin-【next [0-37]】",
+                "SCENE3DOBJ.bin-【next [0-38]】",
+                "SCENE3DOBJ.bin-【next [0-51]】",
+                "SCENE3DOBJ.bin-【next [0-52]】",
+                "SCENE3DOBJ.bin-【next [0-53]】",
+                "SCENE3DOBJ.bin-【next [0-54]】",
+                "SCENE3DOBJ.bin-【next [0-55]】",
+                "SCENE3DOBJ.bin-【next [0-56]】",
+                "SCENE3DOBJ.bin-【next [0-57]】",
+                "SCENE3DOBJ.bin-【next [0-58]】",
+                "SCENE3DOBJ.bin-【next [0-59]】",
+                "SCENE3DOBJ.bin-【next [0-60]】",
+                "SCENE3DOBJ.bin-【next [0-63]】"
+            ],
+            "usedFlag": true
+        },
+        "0-30": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    11.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    3.0,
+                    5.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-27]】"
+            ],
+            "usedFlag": true
+        },
+        "0-31": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    12.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    3.0,
+                    5.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-27]】"
+            ],
+            "usedFlag": true
+        },
+        "0-32": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    13.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    3.0,
+                    5.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-27]】"
+            ],
+            "usedFlag": true
+        },
+        "0-33": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    14.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    3.0,
+                    5.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-27]】"
+            ],
+            "usedFlag": true
+        },
+        "0-34": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    15.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    3.0,
+                    5.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-27]】"
+            ],
+            "usedFlag": true
+        },
+        "0-35": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    16.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    3.0,
+                    5.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-27]】"
+            ],
+            "usedFlag": true
+        },
+        "0-36": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    17.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    3.0,
+                    5.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-27]】"
+            ],
+            "usedFlag": true
+        },
+        "0-37": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    18.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    3.0,
+                    5.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-27]】"
+            ],
+            "usedFlag": true
+        },
+        "0-38": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    19.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    3.0,
+                    5.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-27]】"
+            ],
+            "usedFlag": true
+        },
+        "0-39": {
+            "delay": 60,
+            "nextSection": "0-39",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    20.0
+                ],
+                [
+                    0,
+                    "SetCamDir"
+                ],
+                [
+                    0,
+                    "SetScall",
+                    2.0,
+                    2.0,
+                    3.0,
+                    60.0,
+                    2.0,
+                    2.0,
+                    3.0,
+                    60.0,
+                    2.0,
+                    2.0,
+                    3.0,
+                    60.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    30.0
+                ],
+                [
+                    60,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-42]】",
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-65]】",
+                "COMIC999.bin-【ADD_OBJ [0-39]】",
+                "SCENE3DOBJ.bin-【next [0-39]】"
+            ],
+            "usedFlag": true
+        },
+        "0-40": {
+            "delay": 120,
+            "nextSection": "0-40",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    21.0
+                ],
+                [
+                    0,
+                    "SetCamDir"
+                ],
+                [
+                    0,
+                    "SetScall",
+                    2.0,
+                    1.0,
+                    1.5,
+                    120.0,
+                    2.0,
+                    1.0,
+                    1.5,
+                    120.0,
+                    2.0,
+                    1.0,
+                    1.5,
+                    120.0
+                ],
+                [
+                    60,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    60.0
+                ],
+                [
+                    120,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-42]】",
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-50]】",
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-65]】",
+                "SCENE3DOBJ.bin-【next [0-40]】"
+            ],
+            "usedFlag": true
+        },
+        "0-41": {
+            "delay": 1,
+            "nextSection": "0-41",
+            "scriptList": [
+                [
+                    0,
+                    "IS_TRAIN_HIT",
+                    3.0,
+                    5.0,
+                    3.0,
+                    0.0,
+                    42.0,
+                    3.0
+                ],
+                [
+                    0,
+                    "Length_End",
+                    800.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【next [0-41]】",
+                "SCENE3DOBJ.bin-【next [0-44]】",
+                "SCENE3DOBJ.bin-【next [0-45]】",
+                "SCENE3DOBJ.bin-【next [0-46]】",
+                "SCENE3DOBJ.bin-【next [0-47]】"
+            ],
+            "usedFlag": true
+        },
+        "0-42": {
+            "delay": 5,
+            "nextSection": "0-42",
+            "scriptList": [
+                [
+                    0,
+                    "PlaySE",
+                    1.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    39.0,
+                    0.0,
+                    5.0,
+                    8.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    39.0,
+                    5.0,
+                    1.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    39.0,
+                    -5.0,
+                    3.0,
+                    5.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    40.0,
+                    5.0,
+                    3.0,
+                    2.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    40.0,
+                    -5.0,
+                    2.0,
+                    3.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    40.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "Set3DObj",
+                    -1.0
+                ],
+                [
+                    5,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【IS_TRAIN_HIT [0-41]】",
+                "SCENE3DOBJ.bin-【next [0-42]】",
+                "SCENE3DOBJ.bin-【next [0-65]】"
+            ],
+            "usedFlag": true
+        },
+        "0-43": {
+            "delay": 1,
+            "nextSection": "0-64",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    22.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.53_0-【ANIME [0-43]】",
+                "RAIL_NO.53_105-【ANIME [0-43]】"
+            ],
+            "usedFlag": true
+        },
+        "0-44": {
+            "delay": 1,
+            "nextSection": "0-41",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    23.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.53_2-【ANIME [0-44]】",
+                "RAIL_NO.53_103-【ANIME [0-44]】"
+            ],
+            "usedFlag": true
+        },
+        "0-45": {
+            "delay": 1,
+            "nextSection": "0-41",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    24.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.53_4-【ANIME [0-45]】"
+            ],
+            "usedFlag": true
+        },
+        "0-46": {
+            "delay": 1,
+            "nextSection": "0-41",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    25.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.53_0-【ANIME [0-46]】"
+            ],
+            "usedFlag": true
+        },
+        "0-47": {
+            "delay": 1,
+            "nextSection": "0-41",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    26.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.53_101-【ANIME [0-47]】"
+            ],
+            "usedFlag": true
+        },
+        "0-48": {
+            "delay": 1,
+            "nextSection": "0-49",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    38.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.57_0-【ANIME [0-48]】",
+                "SCENE3DOBJ.bin-【next [0-49]】"
+            ],
+            "usedFlag": true
+        },
+        "0-49": {
+            "delay": 1,
+            "nextSection": "0-48",
+            "scriptList": [
+                [
+                    0,
+                    "IS_TRAIN_HIT",
+                    6.0,
+                    5.0,
+                    5.0,
+                    0.0,
+                    50.0,
+                    3.0
+                ],
+                [
+                    0,
+                    "Length_End",
+                    800.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【next [0-48]】"
+            ],
+            "usedFlag": true
+        },
+        "0-50": {
+            "delay": 180,
+            "nextSection": "0-50",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    27.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    2.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    51.0,
+                    0.0,
+                    5.0,
+                    5.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    52.0,
+                    0.0,
+                    15.0,
+                    5.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    53.0,
+                    5.0,
+                    5.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    54.0,
+                    -5.0,
+                    5.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    55.0,
+                    8.0,
+                    5.0,
+                    5.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    56.0,
+                    -8.0,
+                    5.0,
+                    5.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    57.0,
+                    0.0,
+                    8.0,
+                    10.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    58.0,
+                    0.0,
+                    8.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    59.0,
+                    5.0,
+                    5.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    60.0,
+                    -5.0,
+                    5.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    40.0,
+                    -10.0,
+                    8.0,
+                    4.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    40.0,
+                    7.0,
+                    3.0,
+                    9.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    40.0,
+                    13.0,
+                    5.0,
+                    3.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    40.0,
+                    -13.0,
+                    7.0,
+                    8.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    40.0,
+                    0.0,
+                    5.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "START_COMIC",
+                    307.0
+                ],
+                [
+                    180,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【IS_TRAIN_HIT [0-49]】",
+                "SCENE3DOBJ.bin-【next [0-50]】"
+            ],
+            "usedFlag": true
+        },
+        "0-51": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    28.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    3.0,
+                    5.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-50]】"
+            ],
+            "usedFlag": true
+        },
+        "0-52": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    29.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    2.0,
+                    3.0,
+                    0.2,
+                    0.4,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-50]】"
+            ],
+            "usedFlag": true
+        },
+        "0-53": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    30.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    1.0,
+                    2.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-50]】"
+            ],
+            "usedFlag": true
+        },
+        "0-54": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    31.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    1.0,
+                    2.0,
+                    0.2,
+                    0.3,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-50]】"
+            ],
+            "usedFlag": true
+        },
+        "0-55": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    32.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    100.0,
+                    110.0,
+                    0.5,
+                    1.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-50]】"
+            ],
+            "usedFlag": true
+        },
+        "0-56": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    33.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    80.0,
+                    90.0,
+                    0.5,
+                    1.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-50]】"
+            ],
+            "usedFlag": true
+        },
+        "0-57": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    34.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    2.0,
+                    3.0,
+                    0.1,
+                    0.5,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-50]】"
+            ],
+            "usedFlag": true
+        },
+        "0-58": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    35.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    2.0,
+                    3.0,
+                    0.2,
+                    0.5,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-50]】"
+            ],
+            "usedFlag": true
+        },
+        "0-59": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    36.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    1.0,
+                    2.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-50]】"
+            ],
+            "usedFlag": true
+        },
+        "0-60": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    37.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    90.0,
+                    100.0,
+                    1.0,
+                    2.0,
+                    0.1,
+                    0.2,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【ADD_OBJ [0-50]】"
+            ],
+            "usedFlag": true
+        },
+        "0-61": {
+            "delay": 1,
+            "nextSection": "0-62",
+            "scriptList": [
+                [
+                    0,
+                    "SetRand3DObj",
+                    39.0,
+                    49.0
+                ],
+                [
+                    0,
+                    "RandPos",
+                    -6.0,
+                    6.0,
+                    0.0,
+                    0.0,
+                    -6.0,
+                    6.0
+                ],
+                [
+                    0,
+                    "RandAngleY",
+                    0.0,
+                    360.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.60_0-【ANIME [0-61]】",
+                "RAIL_NO.60_102-【ANIME [0-61]】",
+                "RAIL_NO.60_103-【ANIME [0-61]】",
+                "RAIL_NO.60_4-【ANIME [0-61]】",
+                "RAIL_NO.60_5-【ANIME [0-61]】",
+                "RAIL_NO.60_106-【ANIME [0-61]】",
+                "RAIL_NO.60_7-【ANIME [0-61]】",
+                "RAIL_NO.61_100-【ANIME [0-61]】",
+                "RAIL_NO.61_1-【ANIME [0-61]】",
+                "RAIL_NO.61_103-【ANIME [0-61]】",
+                "RAIL_NO.61_104-【ANIME [0-61]】",
+                "RAIL_NO.61_5-【ANIME [0-61]】",
+                "RAIL_NO.61_6-【ANIME [0-61]】",
+                "RAIL_NO.61_107-【ANIME [0-61]】",
+                "RAIL_NO.62_0-【ANIME [0-61]】",
+                "RAIL_NO.62_101-【ANIME [0-61]】",
+                "RAIL_NO.62_102-【ANIME [0-61]】",
+                "RAIL_NO.62_103-【ANIME [0-61]】",
+                "RAIL_NO.62_4-【ANIME [0-61]】",
+                "RAIL_NO.62_106-【ANIME [0-61]】",
+                "RAIL_NO.62_107-【ANIME [0-61]】",
+                "RAIL_NO.63_100-【ANIME [0-61]】",
+                "RAIL_NO.63_101-【ANIME [0-61]】",
+                "RAIL_NO.63_103-【ANIME [0-61]】",
+                "RAIL_NO.63_4-【ANIME [0-61]】",
+                "RAIL_NO.63_105-【ANIME [0-61]】",
+                "RAIL_NO.63_5-【ANIME [0-61]】",
+                "RAIL_NO.63_6-【ANIME [0-61]】",
+                "RAIL_NO.64_0-【ANIME [0-61]】",
+                "RAIL_NO.64_2-【ANIME [0-61]】",
+                "RAIL_NO.64_102-【ANIME [0-61]】",
+                "RAIL_NO.64_4-【ANIME [0-61]】",
+                "RAIL_NO.64_105-【ANIME [0-61]】",
+                "RAIL_NO.64_106-【ANIME [0-61]】",
+                "RAIL_NO.64_107-【ANIME [0-61]】"
+            ],
+            "usedFlag": true
+        },
+        "0-62": {
+            "delay": 1,
+            "nextSection": "0-62",
+            "scriptList": [
+                [
+                    0,
+                    "IS_TRAIN_HIT",
+                    3.0,
+                    5.0,
+                    3.0,
+                    0.0,
+                    63.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "Length_End",
+                    800.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【next [0-61]】",
+                "SCENE3DOBJ.bin-【next [0-62]】"
+            ],
+            "usedFlag": true
+        },
+        "0-63": {
+            "delay": 1,
+            "nextSection": "0-29",
+            "scriptList": [
+                [
+                    0,
+                    "Offset3DObj",
+                    11.0
+                ],
+                [
+                    0,
+                    "RandPlaySE",
+                    3.0,
+                    17.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    18.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "RandWAngle"
+                ],
+                [
+                    0,
+                    "RandMove",
+                    110.0,
+                    130.0,
+                    3.0,
+                    4.0,
+                    0.2,
+                    0.3,
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【IS_TRAIN_HIT [0-62]】"
+            ],
+            "usedFlag": true
+        },
+        "0-64": {
+            "delay": 1,
+            "nextSection": "0-64",
+            "scriptList": [
+                [
+                    0,
+                    "IS_TRAIN_HIT",
+                    3.0,
+                    5.0,
+                    3.0,
+                    0.0,
+                    65.0,
+                    3.0
+                ],
+                [
+                    0,
+                    "Length_End",
+                    800.0
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【next [0-43]】",
+                "SCENE3DOBJ.bin-【next [0-64]】"
+            ],
+            "usedFlag": true
+        },
+        "0-65": {
+            "delay": 5,
+            "nextSection": "0-42",
+            "scriptList": [
+                [
+                    0,
+                    "START_COMIC",
+                    306.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    1.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    39.0,
+                    0.0,
+                    5.0,
+                    8.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    39.0,
+                    5.0,
+                    1.0,
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    39.0,
+                    -5.0,
+                    3.0,
+                    5.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    40.0,
+                    5.0,
+                    3.0,
+                    2.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    40.0,
+                    -5.0,
+                    2.0,
+                    3.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "ADD_OBJ",
+                    0.0,
+                    40.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "Set3DObj",
+                    -1.0
+                ],
+                [
+                    5,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "SCENE3DOBJ.bin-【IS_TRAIN_HIT [0-64]】"
+            ],
+            "usedFlag": true
+        },
+        "0-66": {
+            "delay": 60,
+            "nextSection": "0-66",
+            "scriptList": [
+                [
+                    0,
+                    "PlaySE",
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    1.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "Set3DObj",
+                    20.0
+                ],
+                [
+                    0,
+                    "SetCamDir"
+                ],
+                [
+                    0,
+                    "SetScall",
+                    2.0,
+                    2.0,
+                    3.0,
+                    60.0,
+                    2.0,
+                    2.0,
+                    3.0,
+                    60.0,
+                    2.0,
+                    2.0,
+                    3.0,
+                    60.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    30.0
+                ],
+                [
+                    60,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "comic120.bin-【TRACK_BOMB [0-66]】",
+                "comic710.bin-【TRACK_BOMB [0-66]】",
+                "comic712.bin-【TRACK_BOMB [0-66]】",
+                "comic716.bin-【TRACK_BOMB [0-66]】",
+                "SCENE3DOBJ.bin-【next [0-66]】"
+            ],
+            "usedFlag": true
+        }
+    }
+}

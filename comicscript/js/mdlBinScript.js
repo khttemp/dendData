@@ -1,122 +1,203 @@
-angular.module('myApp', [])
-    .controller('myCtrl', ['$scope', function($scope) {
-        $scope.mdlBinFileList = [];
-        $scope.scriptList = [];
-        $scope.headerInfoList = {};
+const mdlBinInfoList = {}
 
-        $scope.updateFile = function(path) {
-            readTextFile(path);
-        }
+async function readFile(path, type="text") {
+    // const cacheName = 'script-cache-v2';
 
-        function readFileList(file){
-            var rawFile = new XMLHttpRequest();
-            rawFile.open("GET", file, false);
-            rawFile.onreadystatechange = function (){
-                if (rawFile.readyState === 4){
-                    if (rawFile.status === 200 || rawFile.status == 0){
-                        var allText = rawFile.responseText;
-                        let rows = allText.split("\n");
-                        for (let i = 0; i < rows.length; i++){
-                            if (rows[i] == "") {
-                                continue;
-                            }
-                            rows[i] = rows[i].replaceAll("\r", "");
-                            if (rows[i] == "-") {
-                                let info = {"name":"---", "path":rows[i], "disabled":true};
-                                $scope.mdlBinFileList.push(info);
-                            } else {
-                                let filename = rows[i].split(".txt")[0]
-                                let info = {"name":filename + ".bin", "path":"./mdlBin/" + rows[i], "disabled":false};
-                                $scope.mdlBinFileList.push(info);
-                            }
-                        }
-                    }
-                }
-            };
-            rawFile.send(null);
-        }
-        readFileList("./mdlBinList.txt");
-
-        function readTextFile(file){
-            var rawFile = new XMLHttpRequest();
-            rawFile.open("GET", file, false);
-            rawFile.onreadystatechange = function (){
-                if (rawFile.readyState === 4){
-                    if (rawFile.status === 200 || rawFile.status == 0){
-                        var allText = rawFile.responseText;
-                        TableInput(allText);
-                    }
-                }
-            };
-            rawFile.send(null);
-        }
-        
-        function TableInput(allText){
-            allText = allText.replaceAll("\r", "")
-            let rows = allText.split("\n");
-            let cmdList = [];
-            $scope.scriptList = [];
-            $scope.headerInfoList = {};
-            $scope.headerInfoList["imgList"] = [];
-            $scope.headerInfoList["smfList"] = [];
-            $scope.headerInfoList["wavList"] = [];
-            for (let i = 0; i < rows.length; i++){
-                // \tで分ける
-                let cols = rows[i].split("\t");
-                // imgListの場合
-                if (cols[0] == "imgList") {
-                    for (let j = 1; j < cols.length; j++) {
-                        $scope.headerInfoList["imgList"].push(cols[j]);
-                    }
-                }
-                // seListの場合
-                else if (cols[0] == "smfList") {
-                    for (let j = 1; j < cols.length; j++) {
-                        $scope.headerInfoList["smfList"].push(cols[j]);
-                    }
-                }
-                // bgmListの場合
-                else if (cols[0] == "wavList") {
-                    for (let j = 1; j < cols.length; j++) {
-                        $scope.headerInfoList["wavList"].push(cols[j]);
-                    }
-                }
-                // その他はコミックスクリプト
-                else {
-                    for (let j = 0; j < cols.length; j++) {
-                        if (cols[j] == ""){
-                            continue;
-                        }
-                        if (cols[0] == "-") {
-                            cmdList.push({
-                                "info":cols[j],
-                                "property":"---section---"
-                            });
-                        } else {
-                            cmdList.push({
-                                "info":cols[j],
-                                "property":setProperty(cols, cols[1], j)
-                            });
-                        }
-                    }
-                    $scope.scriptList.push(cmdList);
-                    cmdList = [];
-                }
+    try {
+        // const cache = await caches.open(cacheName);
+        // let res = await cache.match(path);
+        // if (!res) {
+            res = await fetch(path);
+            if (!res.ok) {
+                throw new Error(`${path} パス読込エラー(status: ${res.status})。リフレッシュしてください`);
             }
+            // await cache.put(path, res.clone())
+        // }
+        if (type == "json") {
+            return await res.json();
+        } else {
+            return await res.text();
         }
-        $scope.obj = $scope.mdlBinFileList[0];
-        readTextFile($scope.obj.path);
+    } catch (error) {
+        throw error;
+    }
+}
 
-        function setProperty(cmdList, cmd, idx){
-            if (idx == 1) {
-                if (CMD[cmd].description != "") {
-                    return CMD[cmd].description.replaceAll(' ', '');
-                }
+async function processMdlBinList() {
+    try {
+        const mdlBinListPath = "./mdlBinList.txt";
+        const mdlBinListText = await readFile(mdlBinListPath);
+        const allMdlBinPathList = mdlBinListText.split('\n')
+                            .map(path => path.trim())
+                            .filter(path => path !== "");
+        for (const path of allMdlBinPathList) {
+            if (path != "-") {
+                const jsonContent = await readFile("./mdlBin/" + path, "json");
+                mdlBinInfoList[path] = jsonContent;
             }
-            let index = Number(cmdList[idx]);
-            if (cmd == "Set3DObj" && idx == 2) {
-                return $scope.headerInfoList["smfList"][index];
-            }
-            return "";
+            makeMdlBinOption(path)
         }
-    }]);
+    } catch (error) {
+        writeError(error.stack);
+        throw error;
+    }
+}
+
+function makeMdlBinOption(basename) {
+    const select = document.getElementById("select");
+    if (basename == "-") {
+        select.innerHTML += safeHtml`
+            <option disabled>---</option>
+        `;
+    } else {
+        select.innerHTML += safeHtml`
+            <option value="${basename}">${basename}</option>
+        `;
+    }
+}
+
+function makeMdlBinTable(path) {
+    const table = document.getElementById("scriptTableData");
+    table.innerHTML = "";
+
+    const mdlBinInfo = mdlBinInfoList[path];
+    const sortedKeys = Object.keys(mdlBinInfo["data"]).sort((a, b) => {
+        const [a1, a2] = a.split('-').map(Number);
+        const [b1, b2] = b.split('-').map(Number);
+        return a1 - b1 || a2 - b2;
+    });
+
+    sortedKeys.forEach(key => {
+        const dataSectionRow = table.insertRow();
+        const dataSectionData = [
+            "-",
+            `---#${key}#---`,
+            mdlBinInfo["data"][key]["delay"],
+            mdlBinInfo["data"][key]["nextSection"]
+        ];
+        dataSectionData.forEach(text => {
+            const cell = dataSectionRow.insertCell();
+            cell.textContent = text;
+            cell.classList.add("scriptList");
+            if (!mdlBinInfo["data"][key]["usedFlag"]) {
+                cell.classList.add("not-used-property");
+            } else {
+                cell.classList.add("section-property");
+            }
+        });
+
+        mdlBinInfo["data"][key]["scriptList"].forEach((scriptInfo) => {
+            const dataRow = table.insertRow();
+            scriptInfo.forEach((script, index) => {
+                const cell = dataRow.insertCell();
+                cell.textContent = script;
+                cell.classList.add("scriptList");
+                // cmd
+                if (index == 1) {
+                    cell.classList.add("cmd-name");
+                    cell.classList.add("cmd-property");
+                }
+                // Set3DObj
+                if (scriptInfo[1] == "Set3DObj" && index == 2) {
+                    if (Number(script) != -1) {
+                        cell.classList.add("cmd-param");
+                        cell.classList.add("cmd-property");
+                        cell.dataset.title = mdlBinInfo["smfList"][Number(script)];
+                    }
+                }
+                // Tx
+                else if (scriptInfo[1] == "Tx" && index == 2) {
+                    cell.classList.add("cmd-param");
+                    cell.classList.add("cmd-property");
+                    cell.dataset.title = mdlBinInfo["imgList"][Number(script)];
+                }
+                // PlaySE
+                else if (scriptInfo[1] == "PlaySE" && index == 2) {
+                    cell.classList.add("cmd-param");
+                    cell.classList.add("cmd-property");
+                    cell.dataset.title = mdlBinInfo["wavList"][Number(script)];
+                }
+
+                if (!mdlBinInfo["data"][key]["usedFlag"]) {
+                    cell.classList.add("not-used-property");
+                }
+            })
+        });
+
+        const blankRow = table.insertRow();
+        ["------"].forEach(text => {
+            const cell = blankRow.insertCell();
+            cell.textContent = text;
+            cell.classList.add("scriptList");
+        })
+    });
+    makeTooptip();
+}
+
+function makeTooptip() {
+    const cmdNameItems = document.querySelectorAll(".cmd-name");
+    const cmdParamItems = document.querySelectorAll(".cmd-param");
+    const tooltip = document.getElementById('custom-tooltip');
+
+    cmdNameItems.forEach(item => {
+        item.addEventListener('mouseenter', (event) => {
+            const description = CMD[event.target.textContent].description.replaceAll("<br>", "\n");
+            tooltip.textContent = description;
+            tooltip.classList.add("active");
+        });
+
+        item.addEventListener('mousemove', (event) => {
+            const offsetX = 20;
+            const offsetY = 20;
+
+            tooltip.style.left = `${event.pageX + offsetX}px`;
+            tooltip.style.top = `${event.pageY + offsetY}px`;
+        });
+
+        item.addEventListener('mouseleave', () => {
+            tooltip.textContent = "";
+            tooltip.classList.remove("active");
+        });
+    });
+
+    cmdParamItems.forEach(item => {
+        item.addEventListener('mouseenter', (event) => {
+            const title = event.target.dataset.title;
+            tooltip.textContent = title;
+            tooltip.classList.add("active");
+        });
+
+        item.addEventListener('mousemove', (event) => {
+            const offsetX = 20;
+            const offsetY = 20;
+
+            tooltip.style.left = `${event.pageX + offsetX}px`;
+            tooltip.style.top = `${event.pageY + offsetY}px`;
+        });
+
+        item.addEventListener('mouseleave', () => {
+            tooltip.textContent = "";
+            tooltip.classList.remove("active");
+        });
+    });
+}
+
+function readAllFile() {
+    processMdlBinList();
+}
+
+function writeError(error) {
+    document.getElementById("errorDiv").textContent += error;
+    document.getElementById("errorDiv").textContent += "\n";
+}
+
+function init() {
+    document.getElementById("errorDiv").textContent = "";
+
+    const select = document.getElementById("select");
+    select.addEventListener("change", (event) => makeMdlBinTable(event.target.value));
+
+    readAllFile();
+}
+
+init();

@@ -1,0 +1,71 @@
+{
+    "binName": "LS/BTL_01.bin",
+    "imgList": [],
+    "smfList": [
+        "223_led.smf"
+    ],
+    "wavList": [],
+    "data": {
+        "0-0": {
+            "delay": 600,
+            "nextSection": "0-0",
+            "scriptList": [],
+            "usedList": [
+                "BTL_01.bin-【init [0-0]】",
+                "BTL_01.bin-【next [0-0]】"
+            ],
+            "usedFlag": true
+        },
+        "0-1": {
+            "delay": 120,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    0.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ]
+            ],
+            "usedList": [
+                "comic200.bin-【N_ADD_OBJ [0-1]】"
+            ],
+            "usedFlag": true
+        },
+        "0-2": {
+            "delay": 240,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "HideMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    2.0
+                ],
+                [
+                    120,
+                    "ShowMesh",
+                    1.0
+                ],
+                [
+                    120,
+                    "HideMesh",
+                    2.0
+                ]
+            ],
+            "usedList": [
+                "BTL_01.bin-【next [0-1]】",
+                "BTL_01.bin-【next [0-2]】"
+            ],
+            "usedFlag": true
+        }
+    }
+}

@@ -1,0 +1,1451 @@
+{
+    "binName": "RS/MEI.bin",
+    "imgList": [],
+    "smfList": [
+        "D4_SKY.smf",
+        "AMB_SIGNAL_Y_FLASH.smf",
+        "SIGNAL_NORM.smf",
+        "CLASH_MEI_KASENCHU.smf"
+    ],
+    "wavList": [],
+    "data": {
+        "0-0": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    60,
+                    "Length_End",
+                    1500.0
+                ]
+            ],
+            "usedList": [
+                "MEI.bin-【init [0-0]】",
+                "MEI.bin-【next [0-0]】",
+                "MEI.bin-【next [0-3]】",
+                "MEI.bin-【next [1-0]】",
+                "MEI.bin-【next [2-0]】",
+                "MEI.bin-【next [2-1]】",
+                "MEI.bin-【next [2-2]】",
+                "MEI.bin-【next [3-1]】"
+            ],
+            "usedFlag": true
+        },
+        "0-1": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_OBJ_FOG_NO",
+                    0.0
+                ],
+                [
+                    0,
+                    "SKY_DOME"
+                ],
+                [
+                    0,
+                    "CREATE_INDEX",
+                    8.0
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    0.0,
+                    "YAKEI1"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    1.0,
+                    "YAKEI2"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    2.0,
+                    "BILL_0"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    3.0,
+                    "BILL_1"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    4.0,
+                    "BILL_IN"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    5.0,
+                    "BILL_IN2"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    6.0,
+                    "CLOUD00"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    7.0,
+                    "CLOUD01"
+                ],
+                [
+                    0,
+                    "CREATE_MESH_INDEX",
+                    5.0
+                ],
+                [
+                    0,
+                    "SET_MESH_INDEX",
+                    0.0,
+                    11.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_MESH_INDEX",
+                    1.0,
+                    1.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_MESH_INDEX",
+                    2.0,
+                    2.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_MESH_INDEX",
+                    3.0,
+                    3.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_MESH_INDEX",
+                    4.0,
+                    4.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "CREATE_MAT_ALPHA_INTERLIST",
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_MAT_ALPHA",
+                    0.0,
+                    0.0,
+                    1.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    2.0,
+                    -40.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    4.0,
+                    -50.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    5.0,
+                    -5.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    6.0,
+                    -230.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    7.0,
+                    -230.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "CREATE_UV_MOVE_X",
+                    1.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_X",
+                    1.0,
+                    0.0,
+                    1.0,
+                    2400.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_X",
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_LOOP_X",
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "CREATE_UV_MOVE_X",
+                    2.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_X",
+                    2.0,
+                    0.0,
+                    1.0,
+                    3600.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_X",
+                    2.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_LOOP_X",
+                    2.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "CREATE_UV_MOVE_Y",
+                    1.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_Y",
+                    1.0,
+                    0.0,
+                    1.0,
+                    6000.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_Y",
+                    1.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_LOOP_Y",
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "CREATE_UV_MOVE_Y",
+                    2.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_Y",
+                    2.0,
+                    0.0,
+                    1.0,
+                    8000.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_Y",
+                    2.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_LOOP_Y",
+                    2.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "CREATE_UV_MOVE_X",
+                    3.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_X",
+                    3.0,
+                    0.0,
+                    1.0,
+                    2400.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_X",
+                    3.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_LOOP_X",
+                    3.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "CREATE_UV_MOVE_X",
+                    4.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_X",
+                    4.0,
+                    0.0,
+                    1.0,
+                    3600.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_X",
+                    4.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_LOOP_X",
+                    4.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "CREATE_UV_MOVE_Y",
+                    3.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_Y",
+                    3.0,
+                    0.0,
+                    1.0,
+                    6000.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_Y",
+                    3.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_LOOP_Y",
+                    3.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "CREATE_UV_MOVE_Y",
+                    4.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_Y",
+                    4.0,
+                    0.0,
+                    1.0,
+                    8000.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_MOVE_Y",
+                    4.0,
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_UV_LOOP_Y",
+                    4.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "CNG_ANIME",
+                    0.0,
+                    4.0
+                ]
+            ],
+            "usedList": [
+                "RAIL300.BIN-【BIN_ANIME [0-1]】",
+                "RAIL301.BIN-【BIN_ANIME [0-1]】",
+                "RAIL399.BIN-【BIN_ANIME [0-1]】"
+            ],
+            "usedFlag": true
+        },
+        "0-2": {
+            "delay": 600,
+            "nextSection": "0-2",
+            "scriptList": [],
+            "usedList": [
+                "MEI.bin-【next [0-1]】",
+                "MEI.bin-【next [0-2]】",
+                "MEI.bin-【next [0-4]】",
+                "MEI.bin-【next [0-5]】",
+                "MEI.bin-【next [0-6]】",
+                "MEI.bin-【next [0-7]】",
+                "MEI.bin-【next [0-8]】",
+                "MEI.bin-【next [0-9]】",
+                "MEI.bin-【next [0-10]】",
+                "MEI.bin-【next [0-11]】"
+            ],
+            "usedFlag": true
+        },
+        "0-3": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_OBJ_FOG_NO",
+                    0.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    1.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "F00"
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-4": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "SET_MAT_ALPHA",
+                    0.0,
+                    0.0,
+                    0.0,
+                    15.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "RESTART_MESH_LIST",
+                    0.0,
+                    3.0
+                ]
+            ],
+            "usedList": [
+                "comic3067.bin-【FIRST_OBJ_SET_ANIME [0-4]】",
+                "comic3068.bin-【FIRST_OBJ_SET_ANIME [0-4]】"
+            ],
+            "usedFlag": true
+        },
+        "0-5": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "SET_MAT_ALPHA",
+                    0.0,
+                    0.0,
+                    1.0,
+                    15.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "RESTART_MESH_LIST",
+                    0.0,
+                    3.0
+                ]
+            ],
+            "usedList": [
+                "comic3067.bin-【FIRST_OBJ_SET_ANIME [0-5]】",
+                "comic3068.bin-【FIRST_OBJ_SET_ANIME [0-5]】"
+            ],
+            "usedFlag": true
+        },
+        "0-6": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    50.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    1.0,
+                    -20.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    2.0,
+                    -48.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    3.0,
+                    0.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    4.0,
+                    -62.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    5.0,
+                    -9.0,
+                    180.0,
+                    7.0
+                ]
+            ],
+            "usedList": [
+                "comic3067.bin-【FIRST_OBJ_SET_ANIME [0-6]】",
+                "comic3068.bin-【FIRST_OBJ_SET_ANIME [0-6]】"
+            ],
+            "usedFlag": true
+        },
+        "0-7": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    32.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    1.0,
+                    -20.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    2.0,
+                    -58.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    3.0,
+                    0.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    4.0,
+                    -50.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    5.0,
+                    -9.0,
+                    300.0,
+                    7.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-8": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    32.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    1.0,
+                    -20.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    2.0,
+                    -30.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    3.0,
+                    0.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    4.0,
+                    -45.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    5.0,
+                    -10.0,
+                    300.0,
+                    7.0
+                ]
+            ],
+            "usedList": [
+                "comic3067.bin-【FIRST_OBJ_SET_ANIME [0-8]】",
+                "comic3068.bin-【FIRST_OBJ_SET_ANIME [0-8]】"
+            ],
+            "usedFlag": true
+        },
+        "0-9": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    50.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    1.0,
+                    -26.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    2.0,
+                    -66.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    3.0,
+                    -15.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    4.0,
+                    -86.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    5.0,
+                    -10.0,
+                    300.0,
+                    7.0
+                ]
+            ],
+            "usedList": [
+                "comic3067.bin-【FIRST_OBJ_SET_ANIME [0-9]】",
+                "comic3068.bin-【FIRST_OBJ_SET_ANIME [0-9]】"
+            ],
+            "usedFlag": true
+        },
+        "0-10": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    50.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    1.0,
+                    -15.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    2.0,
+                    -40.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    3.0,
+                    0.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    4.0,
+                    -70.0,
+                    300.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    5.0,
+                    11.0,
+                    300.0,
+                    7.0
+                ]
+            ],
+            "usedList": [
+                "comic3067.bin-【FIRST_OBJ_SET_ANIME [0-10]】",
+                "comic3068.bin-【FIRST_OBJ_SET_ANIME [0-10]】"
+            ],
+            "usedFlag": true
+        },
+        "0-11": {
+            "delay": 1,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    32.0,
+                    0.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    1.0,
+                    -20.0,
+                    0.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    2.0,
+                    -30.0,
+                    0.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    3.0,
+                    0.0,
+                    0.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    4.0,
+                    -45.0,
+                    0.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    5.0,
+                    -10.0,
+                    0.0,
+                    7.0
+                ]
+            ],
+            "usedList": [
+                "comic3067.bin-【FIRST_OBJ_SET_ANIME [0-11]】",
+                "comic3068.bin-【FIRST_OBJ_SET_ANIME [0-11]】"
+            ],
+            "usedFlag": true
+        },
+        "1-0": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    1.0,
+                    0.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "2-0": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    2.0
+                ],
+                [
+                    0,
+                    "SET_OBJ_FOG_NO",
+                    0.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    1.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "F00"
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "2-1": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    2.0
+                ],
+                [
+                    0,
+                    "SET_OBJ_FOG_NO",
+                    0.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    2.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "F00"
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    1.0,
+                    "F01"
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "2-2": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    3.0
+                ],
+                [
+                    0,
+                    "SET_OBJ_FOG_NO",
+                    0.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    2.0,
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "F00"
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    1.0,
+                    "F01"
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "2-3": {
+            "delay": 1,
+            "nextSection": "2-4",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    1.0
+                ],
+                [
+                    0,
+                    "CREATE_INDEX",
+                    1.0
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    0.0,
+                    "POS"
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "F00"
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_ALL_FLG",
+                    1.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "2-4": {
+            "delay": 40,
+            "nextSection": "2-4",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    -2000.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    20,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    40,
+                    "Length_End",
+                    1000.0
+                ]
+            ],
+            "usedList": [
+                "MEI.bin-【next [2-3]】",
+                "MEI.bin-【next [2-4]】"
+            ],
+            "usedFlag": false
+        },
+        "3-0": {
+            "delay": 1,
+            "nextSection": "3-1",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    3.0
+                ],
+                [
+                    0,
+                    "CREATE_INDEX",
+                    9.0
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    0.0,
+                    "UP_POS"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    1.0,
+                    "UP_ROT_X"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    2.0,
+                    "UP_ROT_Y"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    3.0,
+                    "LEFT_POS"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    4.0,
+                    "LEFT_ROT_X"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    5.0,
+                    "LEFT_ROT_Y"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    6.0,
+                    "RIGHT_POS"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    7.0,
+                    "RIGHT_ROT_X"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    8.0,
+                    "RIGHT_ROT_Y"
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-1": {
+            "delay": 300,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_RAND_POS_Y",
+                    0.0,
+                    1.0,
+                    3.0,
+                    30.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_ROT_X",
+                    1.0,
+                    45.0,
+                    70.0,
+                    90.0,
+                    0.0
+                ],
+                [
+                    30,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    -18.0,
+                    60.0,
+                    1.0
+                ],
+                [
+                    90,
+                    "INDEX_RAND_POS_Y",
+                    0.0,
+                    -16.0,
+                    -14.0,
+                    30.0,
+                    2.0
+                ],
+                [
+                    90,
+                    "INDEX_RAND_ROT_X",
+                    1.0,
+                    -85.0,
+                    -90.0,
+                    90.0,
+                    2.0
+                ],
+                [
+                    120,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    -18.0,
+                    30.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_POS_Y",
+                    3.0,
+                    10.0,
+                    15.0,
+                    60.0,
+                    2.0
+                ],
+                [
+                    60,
+                    "INDEX_RAND_POS_Y",
+                    3.0,
+                    -5.0,
+                    0.0,
+                    90.0,
+                    1.0
+                ],
+                [
+                    150,
+                    "INDEX_RAND_POS_Y",
+                    3.0,
+                    2.0,
+                    3.0,
+                    30.0,
+                    2.0
+                ],
+                [
+                    180,
+                    "INDEX_RAND_POS_Y",
+                    3.0,
+                    -3.0,
+                    0.0,
+                    30.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_ROT_Z",
+                    4.0,
+                    70.0,
+                    95.0,
+                    150.0,
+                    0.0
+                ],
+                [
+                    150,
+                    "INDEX_RAND_ROT_Z",
+                    4.0,
+                    85.0,
+                    90.0,
+                    60.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_ROT_Y",
+                    5.0,
+                    -1800.0,
+                    -2880.0,
+                    210.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_POS_Y",
+                    6.0,
+                    10.0,
+                    15.0,
+                    60.0,
+                    2.0
+                ],
+                [
+                    60,
+                    "INDEX_RAND_POS_Y",
+                    6.0,
+                    -5.0,
+                    0.0,
+                    90.0,
+                    1.0
+                ],
+                [
+                    150,
+                    "INDEX_RAND_POS_Y",
+                    6.0,
+                    2.0,
+                    3.0,
+                    30.0,
+                    2.0
+                ],
+                [
+                    180,
+                    "INDEX_RAND_POS_Y",
+                    6.0,
+                    -3.0,
+                    0.0,
+                    30.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_ROT_Z",
+                    7.0,
+                    70.0,
+                    95.0,
+                    150.0,
+                    0.0
+                ],
+                [
+                    150,
+                    "INDEX_RAND_ROT_Z",
+                    7.0,
+                    85.0,
+                    90.0,
+                    60.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_ROT_Y",
+                    8.0,
+                    1800.0,
+                    2880.0,
+                    210.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_POS_X",
+                    0.0,
+                    60.0,
+                    120.0,
+                    150.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_POS_Z",
+                    0.0,
+                    40.0,
+                    100.0,
+                    150.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_POS_X",
+                    3.0,
+                    -80.0,
+                    -60.0,
+                    210.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_POS_Z",
+                    3.0,
+                    50.0,
+                    120.0,
+                    210.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_POS_X",
+                    6.0,
+                    60.0,
+                    80.0,
+                    210.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "INDEX_RAND_POS_Z",
+                    6.0,
+                    50.0,
+                    120.0,
+                    210.0,
+                    2.0
+                ]
+            ],
+            "usedList": [
+                "MEI.bin-【next [3-0]】"
+            ],
+            "usedFlag": false
+        }
+    }
+}

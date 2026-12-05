@@ -1,0 +1,2138 @@
+{
+    "binName": "BS/HK_OBJ.bin",
+    "imgList": [],
+    "smfList": [
+        "HUMIKIRI01_RIGHTBAR.smf",
+        "HUMIKIRI01_LEFTBAR.smf",
+        "SIGNAL_Y_TENMETSU.smf",
+        "SKY_DOOM.smf",
+        "SIGNAL_HK.smf",
+        "bomb.smf",
+        "smoke.smf"
+    ],
+    "wavList": [],
+    "data": {
+        "0-0": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    60,
+                    "Length_End",
+                    1500.0
+                ]
+            ],
+            "usedList": [
+                "HK_OBJ.bin-【init [0-0]】",
+                "HK_OBJ.bin-【next [0-0]】",
+                "HK_OBJ.bin-【next [0-7]】",
+                "HK_OBJ.bin-【next [0-8]】",
+                "HK_OBJ.bin-【next [0-10]】",
+                "HK_OBJ.bin-【next [0-11]】",
+                "HK_OBJ.bin-【next [0-12]】",
+                "HK_OBJ.bin-【next [0-13]】",
+                "HK_OBJ.bin-【next [0-14]】",
+                "HK_OBJ.bin-【next [0-15]】",
+                "HK_OBJ.bin-【next [0-16]】",
+                "HK_OBJ.bin-【next [0-19]】",
+                "HK_OBJ.bin-【next [0-24]】",
+                "HK_OBJ.bin-【next [1-0]】"
+            ],
+            "usedFlag": true
+        },
+        "0-1": {
+            "delay": 1,
+            "nextSection": "0-3",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    0.0
+                ],
+                [
+                    0,
+                    "CREATE_INDEX",
+                    2.0
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    0.0,
+                    "J00"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    1.0,
+                    "J01"
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_Z",
+                    0.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    1.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Z",
+                    0.0,
+                    0.0,
+                    -1.0,
+                    60.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Z",
+                    0.0,
+                    1.0,
+                    1.0,
+                    60.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    1.0,
+                    0.0,
+                    8.0,
+                    75.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    1.0,
+                    1.0,
+                    -5.0,
+                    75.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_Z",
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_X",
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ]
+            ],
+            "usedList": [
+                "SMF[HT_HUMUKIRI_25S.smf]-【ANIME [0-1]】",
+                "SMF[HK_HUMIKIRI25.smf]-【ANIME [0-1]】"
+            ],
+            "usedFlag": true
+        },
+        "0-2": {
+            "delay": 1,
+            "nextSection": "0-3",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    0.0
+                ],
+                [
+                    0,
+                    "CREATE_INDEX",
+                    2.0
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    0.0,
+                    "J00"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    1.0,
+                    "J01"
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_Z",
+                    0.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    1.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Z",
+                    0.0,
+                    0.0,
+                    -1.0,
+                    60.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Z",
+                    0.0,
+                    1.0,
+                    1.0,
+                    60.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    1.0,
+                    0.0,
+                    8.0,
+                    75.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    1.0,
+                    1.0,
+                    -5.0,
+                    75.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_Z",
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_X",
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ]
+            ],
+            "usedList": [
+                "SMF[HT_HUMUKIRI_25S.smf]-【ANIME [0-2]】",
+                "SMF[HK_HUMIKIRI25.smf]-【ANIME [0-2]】"
+            ],
+            "usedFlag": true
+        },
+        "0-3": {
+            "delay": 60,
+            "nextSection": "0-3",
+            "scriptList": [
+                [
+                    0,
+                    "ShowMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    30,
+                    "ShowMesh",
+                    2.0
+                ],
+                [
+                    30,
+                    "HideMesh",
+                    1.0
+                ],
+                [
+                    60,
+                    "Length_End",
+                    1500.0
+                ]
+            ],
+            "usedList": [
+                "HK_OBJ.bin-【next [0-1]】",
+                "HK_OBJ.bin-【next [0-2]】",
+                "HK_OBJ.bin-【next [0-3]】",
+                "HK_OBJ.bin-【next [0-4]】",
+                "HK_OBJ.bin-【next [0-5]】"
+            ],
+            "usedFlag": true
+        },
+        "0-4": {
+            "delay": 1,
+            "nextSection": "0-3",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    1.0
+                ],
+                [
+                    0,
+                    "CREATE_INDEX",
+                    2.0
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    0.0,
+                    "J00"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    1.0,
+                    "J01"
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_Z",
+                    0.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    1.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Z",
+                    0.0,
+                    0.0,
+                    -1.0,
+                    60.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Z",
+                    0.0,
+                    1.0,
+                    1.0,
+                    60.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    1.0,
+                    0.0,
+                    8.0,
+                    75.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    1.0,
+                    1.0,
+                    -5.0,
+                    75.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_Z",
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_X",
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ]
+            ],
+            "usedList": [
+                "SMF[HK_HUMIKIRI25.smf]-【ANIME [0-4]】"
+            ],
+            "usedFlag": true
+        },
+        "0-5": {
+            "delay": 1,
+            "nextSection": "0-3",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    1.0
+                ],
+                [
+                    0,
+                    "CREATE_INDEX",
+                    2.0
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    0.0,
+                    "J00"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    1.0,
+                    "J01"
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_Z",
+                    0.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    1.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Z",
+                    0.0,
+                    0.0,
+                    -1.0,
+                    60.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Z",
+                    0.0,
+                    1.0,
+                    1.0,
+                    60.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    1.0,
+                    0.0,
+                    8.0,
+                    75.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    1.0,
+                    1.0,
+                    -5.0,
+                    75.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_Z",
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_X",
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ]
+            ],
+            "usedList": [
+                "SMF[HK_HUMIKIRI25.smf]-【ANIME [0-5]】"
+            ],
+            "usedFlag": true
+        },
+        "0-6": {
+            "delay": 1,
+            "nextSection": "0-9",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    2.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-7": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    3.0
+                ],
+                [
+                    0,
+                    "CREATE_INDEX",
+                    2.0
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    0.0,
+                    "ROT"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    1.0,
+                    "ROT2"
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_Y",
+                    0.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Y",
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Y",
+                    0.0,
+                    1.0,
+                    360.0,
+                    240.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_Y",
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_Y",
+                    1.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Y",
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Y",
+                    1.0,
+                    1.0,
+                    360.0,
+                    30.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_Y",
+                    1.0,
+                    1.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-8": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    4.0
+                ],
+                [
+                    0,
+                    "CREATE_INDEX",
+                    11.0
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    0.0,
+                    "BODY_ROT"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    1.0,
+                    "NECK_DIR"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    2.0,
+                    "TW_L_DIR"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    3.0,
+                    "TW_R_DIR"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    4.0,
+                    "SLUSTER_DIR"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    5.0,
+                    "ARM_L_DIR"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    6.0,
+                    "ARM_R_DIR"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    7.0,
+                    "BP_DIR"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    8.0,
+                    "BASE"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    9.0,
+                    "FLY_ROOT"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    10.0,
+                    "SL2_DIR"
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    0.0,
+                    3.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    0.0,
+                    0.0,
+                    85.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    0.0,
+                    1.0,
+                    88.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    0.0,
+                    2.0,
+                    85.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_X",
+                    0.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    1.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    1.0,
+                    0.0,
+                    -70.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    1.0,
+                    1.0,
+                    -70.0,
+                    180.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    2.0,
+                    3.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    2.0,
+                    0.0,
+                    40.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    2.0,
+                    1.0,
+                    60.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    2.0,
+                    2.0,
+                    40.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_X",
+                    2.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    3.0,
+                    3.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    3.0,
+                    0.0,
+                    40.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    3.0,
+                    1.0,
+                    20.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    3.0,
+                    2.0,
+                    40.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_X",
+                    3.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    4.0,
+                    3.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    4.0,
+                    0.0,
+                    80.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    4.0,
+                    1.0,
+                    85.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    4.0,
+                    2.0,
+                    80.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_X",
+                    4.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    5.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_Y",
+                    5.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_Z",
+                    5.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    5.0,
+                    0.0,
+                    -84.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    5.0,
+                    1.0,
+                    -84.0,
+                    180.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Y",
+                    5.0,
+                    0.0,
+                    73.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Y",
+                    5.0,
+                    1.0,
+                    73.0,
+                    180.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Z",
+                    5.0,
+                    0.0,
+                    83.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Z",
+                    5.0,
+                    1.0,
+                    83.0,
+                    180.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    6.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_Y",
+                    6.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_Z",
+                    6.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    6.0,
+                    0.0,
+                    -84.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    6.0,
+                    1.0,
+                    -84.0,
+                    180.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Y",
+                    6.0,
+                    0.0,
+                    -73.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Y",
+                    6.0,
+                    1.0,
+                    -73.0,
+                    180.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Z",
+                    6.0,
+                    0.0,
+                    -83.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Z",
+                    6.0,
+                    1.0,
+                    -83.0,
+                    180.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    7.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    7.0,
+                    0.0,
+                    83.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    7.0,
+                    1.0,
+                    83.0,
+                    180.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_Y",
+                    8.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Y",
+                    8.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_Y",
+                    8.0,
+                    1.0,
+                    360.0,
+                    180.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_Y",
+                    8.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_L_POS_X",
+                    9.0,
+                    3.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_L_POS_X",
+                    9.0,
+                    0.0,
+                    7.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_L_POS_X",
+                    9.0,
+                    1.0,
+                    15.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_L_POS_X",
+                    9.0,
+                    2.0,
+                    7.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_LPOSX",
+                    9.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_L_POS_Y",
+                    9.0,
+                    3.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_L_POS_Y",
+                    9.0,
+                    0.0,
+                    7.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_L_POS_Y",
+                    9.0,
+                    1.0,
+                    15.0,
+                    120.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_L_POS_Y",
+                    9.0,
+                    2.0,
+                    7.0,
+                    180.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_LPOSY",
+                    9.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "IB_LI_CREATE_ROT_X",
+                    10.0,
+                    2.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    10.0,
+                    0.0,
+                    19.0,
+                    30.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_ROT_X",
+                    10.0,
+                    1.0,
+                    -10.0,
+                    60.0,
+                    7.0
+                ],
+                [
+                    0,
+                    "IB_LI_SET_LOOP_X",
+                    10.0,
+                    1.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-9": {
+            "delay": 60,
+            "nextSection": "0-9",
+            "scriptList": [
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    1.0
+                ],
+                [
+                    15,
+                    "HideMesh",
+                    1.0
+                ],
+                [
+                    15,
+                    "ShowMesh",
+                    2.0
+                ],
+                [
+                    30,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    30,
+                    "ShowMesh",
+                    1.0
+                ],
+                [
+                    45,
+                    "HideMesh",
+                    1.0
+                ],
+                [
+                    45,
+                    "ShowMesh",
+                    2.0
+                ],
+                [
+                    60,
+                    "Length_End",
+                    1500.0
+                ]
+            ],
+            "usedList": [
+                "HK_OBJ.bin-【next [0-6]】",
+                "HK_OBJ.bin-【next [0-9]】"
+            ],
+            "usedFlag": false
+        },
+        "0-10": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    4.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "BLUE"
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    7.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.30_1-【ANIME [0-10]】",
+                "RAIL_NO.605_1-【ANIME [0-10]】",
+                "RAIL_NO.106_1-【ANIME [0-10]】",
+                "RAIL_NO.117_1-【ANIME [0-10]】",
+                "RAIL_NO.128_1-【ANIME [0-10]】",
+                "RAIL_NO.144_1-【ANIME [0-10]】",
+                "RAIL_NO.202_1-【ANIME [0-10]】",
+                "RAIL_NO.220_1-【ANIME [0-10]】",
+                "RAIL_NO.238_1-【ANIME [0-10]】",
+                "RAIL_NO.254_1-【ANIME [0-10]】",
+                "RAIL_NO.279_1-【ANIME [0-10]】",
+                "RAIL_NO.286_1-【ANIME [0-10]】",
+                "RAIL_NO.303_1-【ANIME [0-10]】",
+                "RAIL_NO.314_1-【ANIME [0-10]】",
+                "RAIL_NO.340_1-【ANIME [0-10]】",
+                "RAIL_NO.351_1-【ANIME [0-10]】",
+                "RAIL_NO.363_1-【ANIME [0-10]】",
+                "RAIL_NO.372_1-【ANIME [0-10]】",
+                "RAIL_NO.431_1-【ANIME [0-10]】",
+                "RAIL_NO.434_1-【ANIME [0-10]】",
+                "RAIL_NO.443_1-【ANIME [0-10]】",
+                "RAIL_NO.461_1-【ANIME [0-10]】",
+                "RAIL_NO.479_1-【ANIME [0-10]】",
+                "RAIL_NO.501_1-【ANIME [0-10]】",
+                "RAIL_NO.516_1-【ANIME [0-10]】",
+                "RAIL_NO.552_1-【ANIME [0-10]】",
+                "RAIL_NO.569_1-【ANIME [0-10]】",
+                "RAIL_NO.579_1-【ANIME [0-10]】",
+                "RAIL_NO.608_1-【ANIME [0-10]】",
+                "RAIL_NO.640_1-【ANIME [0-10]】",
+                "RAIL_NO.656_1-【ANIME [0-10]】",
+                "RAIL_NO.676_1-【ANIME [0-10]】",
+                "RAIL_NO.692_1-【ANIME [0-10]】",
+                "RAIL_NO.712_1-【ANIME [0-10]】",
+                "RAIL_NO.734_1-【ANIME [0-10]】",
+                "RAIL_NO.749_1-【ANIME [0-10]】",
+                "RAIL_NO.791_1-【ANIME [0-10]】",
+                "RAIL_NO.834_1-【ANIME [0-10]】",
+                "RAIL_NO.849_1-【ANIME [0-10]】",
+                "RAIL_NO.862_1-【ANIME [0-10]】",
+                "RAIL_NO.889_1-【ANIME [0-10]】",
+                "RAIL_NO.901_1-【ANIME [0-10]】",
+                "RAIL_NO.910_1-【ANIME [0-10]】"
+            ],
+            "usedFlag": true
+        },
+        "0-11": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    4.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "BLUE"
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    7.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.78_1-【ANIME [0-11]】",
+                "RAIL_NO.99_1-【ANIME [0-11]】",
+                "RAIL_NO.169_1-【ANIME [0-11]】",
+                "RAIL_NO.293_1-【ANIME [0-11]】",
+                "RAIL_NO.318_1-【ANIME [0-11]】",
+                "RAIL_NO.333_1-【ANIME [0-11]】",
+                "RAIL_NO.367_1-【ANIME [0-11]】",
+                "RAIL_NO.389_1-【ANIME [0-11]】",
+                "RAIL_NO.395_1-【ANIME [0-11]】",
+                "RAIL_NO.415_1-【ANIME [0-11]】",
+                "RAIL_NO.423_1-【ANIME [0-11]】",
+                "RAIL_NO.545_1-【ANIME [0-11]】",
+                "RAIL_NO.575_1-【ANIME [0-11]】",
+                "RAIL_NO.587_1-【ANIME [0-11]】",
+                "RAIL_NO.618_1-【ANIME [0-11]】",
+                "RAIL_NO.624_1-【ANIME [0-11]】",
+                "RAIL_NO.638_1-【ANIME [0-11]】",
+                "RAIL_NO.658_1-【ANIME [0-11]】",
+                "RAIL_NO.690_1-【ANIME [0-11]】"
+            ],
+            "usedFlag": true
+        },
+        "0-12": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    4.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "BLUE"
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    7.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-13": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    4.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    2.0,
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "BLUE"
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    1.0,
+                    "GG"
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    7.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.177_1-【ANIME [0-13]】",
+                "RAIL_NO.205_1-【ANIME [0-13]】",
+                "RAIL_NO.210_1-【ANIME [0-13]】",
+                "RAIL_NO.244_1-【ANIME [0-13]】",
+                "RAIL_NO.255_1-【ANIME [0-13]】",
+                "RAIL_NO.266_1-【ANIME [0-13]】",
+                "RAIL_NO.272_1-【ANIME [0-13]】",
+                "RAIL_NO.347_1-【ANIME [0-13]】",
+                "RAIL_NO.460_1-【ANIME [0-13]】",
+                "RAIL_NO.472_1-【ANIME [0-13]】",
+                "RAIL_NO.503_1-【ANIME [0-13]】",
+                "RAIL_NO.597_1-【ANIME [0-13]】",
+                "RAIL_NO.682_1-【ANIME [0-13]】",
+                "RAIL_NO.729_1-【ANIME [0-13]】",
+                "RAIL_NO.190_1-【ANIME [0-13]】",
+                "RAIL_NO.195_1-【ANIME [0-13]】",
+                "RAIL_NO.271_1-【ANIME [0-13]】",
+                "RAIL_NO.422_1-【ANIME [0-13]】",
+                "RAIL_NO.428_1-【ANIME [0-13]】",
+                "RAIL_NO.490_1-【ANIME [0-13]】",
+                "RAIL_NO.498_1-【ANIME [0-13]】",
+                "RAIL_NO.718_1-【ANIME [0-13]】",
+                "RAIL_NO.763_1-【ANIME [0-13]】"
+            ],
+            "usedFlag": true
+        },
+        "0-14": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    4.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    2.0,
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "BLUE"
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    1.0,
+                    "GG"
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    7.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-15": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    4.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    2.0,
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "BLUE"
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    1.0,
+                    "GG"
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    7.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-16": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    4.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    1.0,
+                    1.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "BLUE"
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    7.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-17": {
+            "delay": 1,
+            "nextSection": "0-18",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    4.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    2.0,
+                    1.0,
+                    4.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "BLUE"
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    1.0,
+                    "RED"
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "CREATE_INDEX",
+                    2.0
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    0.0,
+                    "BLUE"
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    1.0,
+                    "RED"
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    -2000.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_ALL_FLG",
+                    1.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "0-18": {
+            "delay": 1,
+            "nextSection": "0-18",
+            "scriptList": [
+                [
+                    0,
+                    "IsStart",
+                    0.0,
+                    19.0
+                ]
+            ],
+            "usedList": [
+                "HK_OBJ.bin-【next [0-17]】",
+                "HK_OBJ.bin-【next [0-18]】"
+            ],
+            "usedFlag": false
+        },
+        "0-19": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    0.0,
+                    14.585,
+                    0.0
+                ],
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    1.0,
+                    -2000.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "HK_OBJ.bin-【IsStart [0-18]】"
+            ],
+            "usedFlag": true
+        },
+        "0-20": {
+            "delay": 1,
+            "nextSection": "0-21",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    2.0
+                ],
+                [
+                    0,
+                    "CREATE_INDEX",
+                    1.0
+                ],
+                [
+                    0,
+                    "MDL_GETINDEX",
+                    0.0,
+                    "POS"
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    1.0,
+                    3.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "F00"
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_ALL_FLG",
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.33_2-【ANIME [0-20]】",
+                "RAIL_NO.48_2-【ANIME [0-20]】",
+                "RAIL_NO.60_2-【ANIME [0-20]】",
+                "RAIL_NO.66_2-【ANIME [0-20]】",
+                "RAIL_NO.75_2-【ANIME [0-20]】",
+                "RAIL_NO.81_2-【ANIME [0-20]】",
+                "RAIL_NO.88_2-【ANIME [0-20]】",
+                "RAIL_NO.92_2-【ANIME [0-20]】",
+                "RAIL_NO.100_2-【ANIME [0-20]】",
+                "RAIL_NO.107_2-【ANIME [0-20]】",
+                "RAIL_NO.114_2-【ANIME [0-20]】",
+                "RAIL_NO.118_2-【ANIME [0-20]】",
+                "RAIL_NO.132_2-【ANIME [0-20]】",
+                "RAIL_NO.136_2-【ANIME [0-20]】",
+                "RAIL_NO.139_2-【ANIME [0-20]】",
+                "RAIL_NO.145_2-【ANIME [0-20]】",
+                "RAIL_NO.150_2-【ANIME [0-20]】",
+                "RAIL_NO.155_2-【ANIME [0-20]】",
+                "RAIL_NO.160_2-【ANIME [0-20]】",
+                "RAIL_NO.166_2-【ANIME [0-20]】",
+                "RAIL_NO.172_2-【ANIME [0-20]】",
+                "RAIL_NO.175_2-【ANIME [0-20]】",
+                "RAIL_NO.180_2-【ANIME [0-20]】",
+                "RAIL_NO.186_2-【ANIME [0-20]】",
+                "RAIL_NO.193_2-【ANIME [0-20]】",
+                "RAIL_NO.226_2-【ANIME [0-20]】",
+                "RAIL_NO.232_2-【ANIME [0-20]】",
+                "RAIL_NO.390_2-【ANIME [0-20]】",
+                "RAIL_NO.396_2-【ANIME [0-20]】",
+                "RAIL_NO.408_2-【ANIME [0-20]】",
+                "RAIL_NO.548_2-【ANIME [0-20]】",
+                "RAIL_NO.554_2-【ANIME [0-20]】",
+                "RAIL_NO.558_2-【ANIME [0-20]】",
+                "RAIL_NO.561_2-【ANIME [0-20]】",
+                "RAIL_NO.565_2-【ANIME [0-20]】",
+                "RAIL_NO.571_2-【ANIME [0-20]】",
+                "RAIL_NO.576_2-【ANIME [0-20]】",
+                "RAIL_NO.583_2-【ANIME [0-20]】",
+                "RAIL_NO.587_2-【ANIME [0-20]】",
+                "RAIL_NO.600_2-【ANIME [0-20]】",
+                "RAIL_NO.684_2-【ANIME [0-20]】",
+                "RAIL_NO.108_2-【ANIME [0-20]】",
+                "RAIL_NO.111_2-【ANIME [0-20]】",
+                "RAIL_NO.135_2-【ANIME [0-20]】",
+                "RAIL_NO.141_2-【ANIME [0-20]】",
+                "RAIL_NO.153_2-【ANIME [0-20]】",
+                "RAIL_NO.159_2-【ANIME [0-20]】",
+                "RAIL_NO.220_2-【ANIME [0-20]】",
+                "RAIL_NO.234_2-【ANIME [0-20]】",
+                "RAIL_NO.242_2-【ANIME [0-20]】",
+                "RAIL_NO.300_2-【ANIME [0-20]】",
+                "RAIL_NO.307_2-【ANIME [0-20]】",
+                "RAIL_NO.338_2-【ANIME [0-20]】",
+                "RAIL_NO.347_2-【ANIME [0-20]】",
+                "RAIL_NO.354_2-【ANIME [0-20]】",
+                "RAIL_NO.400_2-【ANIME [0-20]】",
+                "RAIL_NO.413_2-【ANIME [0-20]】",
+                "RAIL_NO.440_2-【ANIME [0-20]】",
+                "RAIL_NO.534_2-【ANIME [0-20]】",
+                "RAIL_NO.575_2-【ANIME [0-20]】",
+                "RAIL_NO.582_2-【ANIME [0-20]】",
+                "RAIL_NO.586_2-【ANIME [0-20]】",
+                "RAIL_NO.593_2-【ANIME [0-20]】",
+                "RAIL_NO.621_2-【ANIME [0-20]】",
+                "RAIL_NO.637_2-【ANIME [0-20]】",
+                "RAIL_NO.643_2-【ANIME [0-20]】",
+                "RAIL_NO.653_2-【ANIME [0-20]】",
+                "RAIL_NO.700_2-【ANIME [0-20]】",
+                "RAIL_NO.709_2-【ANIME [0-20]】",
+                "RAIL_NO.714_2-【ANIME [0-20]】",
+                "RAIL_NO.762_2-【ANIME [0-20]】",
+                "RAIL_NO.768_2-【ANIME [0-20]】",
+                "RAIL_NO.787_2-【ANIME [0-20]】",
+                "RAIL_NO.793_2-【ANIME [0-20]】",
+                "RAIL_NO.804_2-【ANIME [0-20]】",
+                "RAIL_NO.809_2-【ANIME [0-20]】",
+                "RAIL_NO.816_2-【ANIME [0-20]】",
+                "RAIL_NO.820_2-【ANIME [0-20]】"
+            ],
+            "usedFlag": true
+        },
+        "0-21": {
+            "delay": 40,
+            "nextSection": "0-21",
+            "scriptList": [
+                [
+                    0,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    -2000.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    20,
+                    "INDEX_BONE_L_POS_Y",
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    40,
+                    "Length_End",
+                    1500.0
+                ]
+            ],
+            "usedList": [
+                "HK_OBJ.bin-【next [0-20]】",
+                "HK_OBJ.bin-【next [0-21]】"
+            ],
+            "usedFlag": true
+        },
+        "0-22": {
+            "delay": 1,
+            "nextSection": "0-23",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    3.0
+                ],
+                [
+                    0,
+                    "SKY_DOME"
+                ]
+            ],
+            "usedList": [
+                "RAIL103.BIN-【BIN_ANIME [0-22]】",
+                "RAIL104.BIN-【BIN_ANIME [0-22]】",
+                "RAIL105.BIN-【BIN_ANIME [0-22]】"
+            ],
+            "usedFlag": true
+        },
+        "0-23": {
+            "delay": 6000,
+            "nextSection": "0-23",
+            "scriptList": [],
+            "usedList": [
+                "HK_OBJ.bin-【next [0-22]】",
+                "HK_OBJ.bin-【next [0-23]】"
+            ],
+            "usedFlag": true
+        },
+        "0-24": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    4.0
+                ],
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    2.0,
+                    1.0,
+                    4.0
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    0.0,
+                    "BLUE"
+                ],
+                [
+                    0,
+                    "SET_LENSFLEAR_MT",
+                    1.0,
+                    "MINI"
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    7.0
+                ]
+            ],
+            "usedList": [
+                "RAIL_NO.1_1-【ANIME [0-24]】"
+            ],
+            "usedFlag": true
+        },
+        "0-25": {
+            "delay": 60,
+            "nextSection": "0-25",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    5.0
+                ],
+                [
+                    0,
+                    "SetCamDir"
+                ],
+                [
+                    0,
+                    "SetScall",
+                    2.0,
+                    2.0,
+                    3.0,
+                    60.0,
+                    2.0,
+                    2.0,
+                    3.0,
+                    60.0,
+                    2.0,
+                    2.0,
+                    3.0,
+                    60.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    30.0
+                ],
+                [
+                    60,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "comic1401.bin-【TRACK_BOMB [0-25]】",
+                "HK_OBJ.bin-【next [0-25]】"
+            ],
+            "usedFlag": true
+        },
+        "0-26": {
+            "delay": 60,
+            "nextSection": "0-26",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    6.0
+                ],
+                [
+                    0,
+                    "SetCamDir"
+                ],
+                [
+                    0,
+                    "SetScall",
+                    2.0,
+                    1.0,
+                    1.5,
+                    120.0,
+                    2.0,
+                    1.0,
+                    1.5,
+                    120.0,
+                    2.0,
+                    1.0,
+                    1.5,
+                    120.0
+                ],
+                [
+                    60,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    60.0
+                ],
+                [
+                    120,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "HK_OBJ.bin-【next [0-26]】"
+            ],
+            "usedFlag": false
+        },
+        "1-0": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "CREATE_LENSFLEAR",
+                    1.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "SMF[HT_HUMUKIRI_25S.smf]-【ANIME [1-0]】",
+                "SMF[HK_HUMIKIRI25.smf]-【ANIME [1-0]】"
+            ],
+            "usedFlag": true
+        }
+    }
+}

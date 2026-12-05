@@ -1,74 +1,101 @@
-<html ng-app="myApp">
+<html>
     <head>
         <meta charset="utf-8">
         <title>電Ⅾコミックスクリプト</title>
-        <link rel="stylesheet" href="./js/jquery-ui.min.css">
-        <script src="./js/jquery.js"></script>
-        <script src="./js/jquery-ui.min.js"></script>
-        <script src="./js/angular.min.js"></script>
-        <script>
-            $( function() {
-                $( document ).tooltip({
-                    content:function(){
-                        return this.getAttribute("title");
-                    }
-                });
-            } );
-        </script>
+        <script src="./js/safeHtml.js"></script>
+        <script src="./js/cmd.js"></script>
+        <script defer src="./js/mdlBinScript.js"></script>
+        <style>
+            :root {
+                color-scheme: light dark;
+            }
+            table {
+                border-collapse: separate;
+                border-spacing: 2px;
+                border: 1px solid #A8A8A8;
+            }
+            table th,
+            table td {
+                border: 1px inset #545454;
+            }
+
+            .comicTitle {
+                min-width: 90px;
+            }
+            .comicList {
+                padding-left: 12px;
+                padding-right: 12px;
+                text-align: center;
+                min-width: 60px;
+            }
+            .scriptList {
+                padding-left: 12px;
+                padding-right: 12px;
+                text-align: center;
+                min-width: 50px;
+            }
+            .cmd-property {
+                cursor: pointer;
+                color: #2563EB;
+                text-decoration: underline;
+            }
+
+            .mdlBinListContainer {
+                position: fixed;
+                right: 10px;
+                top: 10px;
+            }
+
+            #custom-tooltip {
+                position: absolute;
+                padding: 8px 12px;
+                border: 1px solid light-dark(#121212, #ffffff);
+                background-color: light-dark(#ffffff, #121212);
+                border-radius: 4px;
+                font-size: 14px;
+                white-space: pre-line;
+                pointer-events: none;
+            }
+
+            .hidden-tooltip {
+                visibility: hidden;
+                opacity: 0;
+                transform: translateY(15px);
+                transition: opacity 0.25s ease-out, transform 0.25s ease-out;
+            }
+            .hidden-tooltip.active {
+                visibility: visible;
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+            .section-property {
+                background-color: #B6E3FA;
+                color: #111827;
+            }
+
+            .not-used-property {
+                background-color: #E5E7EB;
+                color: #111827;
+            }
+        </style>
     </head>
-    <style>
-        .comicList {
-            padding-left: 12px;
-            padding-right: 12px;
-            text-align: center;
-        }
-        .comicTitle {
-            min-width: 90px;
-        }
-        .scriptList {
-            padding-left: 12px;
-            padding-right: 12px;
-            text-align: center;
-        }
-        .cmd-property {
-            cursor: pointer;
-            color: blue;
-            text-decoration: underline;
-        }
-        .section-property {
-            background-color: #CCCCCC;
-        }
-        .active {
-            background-color: yellow;
-        }
-        div.ui-tooltip {
-            max-width: 400px;
-        }
-    </style>
-    <body ng-controller="myCtrl">
-        <div>
-            <table id="script" border="1">
-                <tr ng-repeat="cmdList in scriptList track by $index">
-                    <td ng-repeat="cmd in cmdList track by $index" class="scriptList" ng-class="cmd.property == '---section---' ? 'section-property' : ''">
-                        <div ng-if="cmd.property != '' && cmd.property != '---section---'" title="{{cmd.property}}" class="cmd-property">
-                            {{cmd.info}}
-                        </div>
-                        <div ng-if="cmd.property == '---section---'" class="sec-property">
-                            {{cmd.info}}
-                        </div>
-                        <div ng-if="cmd.property == ''">
-                            {{cmd.info}}
-                        </div>
-                    </td>
-                </tr>
-            </table>
-        </div>
-        <div style="position: fixed; right: 10px; top: 10px;">
-            <select id="select" ng-model="obj" ng-options="mdlBin.name disable when mdlBin.disabled for mdlBin in mdlBinFileList" ng-change="updateFile(obj.path)">
-                <option value="" disabled>モデルバイナリのファイルを選択</option>
-            </select>
-        </div>
+    <body>
+        <main>
+            <article>
+                <section>
+                    <table id="scriptTableData"></table>
+                    <div id="custom-tooltip" class="hidden-tooltip"></div>
+                </section>
+            </article>
+            <article class="mdlBinListContainer">
+                <select id="select">
+                    <option disabled selected>モデルバイナリのファイルを選択</option>
+                </select>
+            </article>
+            <section>
+                <div id="errorDiv" style="white-space: pre-wrap;"></div>
+            </section>
+        </main>
     </body>
-    <script src="./js/cmd.js"></script>
-    <script src="./js/mdlBinScript.js"></script>
 </html>

@@ -1,0 +1,1390 @@
+{
+    "binName": "LS/OP_ANIME.bin",
+    "imgList": [
+        "dend_logo.tga",
+        "dend_logo.tga",
+        "dend_logo.tga",
+        "dend_logo.tga",
+        "takumi1P.tga",
+        "keisuke1P.tga",
+        "nakazato1P.tga",
+        "singo1P.tga",
+        "ryousuke1P.tga",
+        "caution.bmp",
+        "OP_LAST.bmp",
+        "st_product.tga",
+        "st_taku.tga",
+        "st_kesuke.tga",
+        "st_singo.tga",
+        "st_naka.tga",
+        "st_ryo.tga",
+        "st_mob2.tga",
+        "st_mob.tga",
+        "st_music.tga",
+        "st_op.tga",
+        "st_circle.tga"
+    ],
+    "smfList": [
+        "signal_chu.smf",
+        "white_bord.smf",
+        "black_box.smf",
+        "OP_2000_1.smf",
+        "OP_2000_2.smf",
+        "light_ton.smf",
+        "OP_8200_1.smf",
+        "OP_8200_BEAM.smf",
+        "OP_800_1.smf",
+        "OP_800_JOINT.smf",
+        "OP_UV.smf",
+        "OP_UV_L.smf",
+        "OP_7001_BODY.smf",
+        "OP_7001_Door_R.smf",
+        "OP_7001_Door_L.smf",
+        "OP_7001_BEAM.smf"
+    ],
+    "wavList": [
+        "BOMB.wav",
+        "caution.WAV"
+    ],
+    "data": {
+        "0-0": {
+            "delay": 600,
+            "nextSection": "0-0",
+            "scriptList": [],
+            "usedList": [
+                "OP_ANIME.bin-【init [0-0]】",
+                "OP_ANIME.bin-【next [0-0]】",
+                "OP_ANIME.bin-【next [0-1]】",
+                "OP_ANIME.bin-【next [0-2]】",
+                "OP_ANIME.bin-【next [0-3]】",
+                "OP_ANIME.bin-【next [0-4]】",
+                "OP_ANIME.bin-【next [0-5]】",
+                "OP_ANIME.bin-【next [0-6]】",
+                "OP_ANIME.bin-【next [0-7]】",
+                "OP_ANIME.bin-【next [0-8]】",
+                "OP_ANIME.bin-【next [0-9]】",
+                "OP_ANIME.bin-【next [0-10]】",
+                "OP_ANIME.bin-【next [0-11]】",
+                "OP_ANIME.bin-【next [0-12]】",
+                "OP_ANIME.bin-【next [1-0]】",
+                "OP_ANIME.bin-【next [1-1]】",
+                "OP_ANIME.bin-【next [1-2]】",
+                "OP_ANIME.bin-【next [1-3]】",
+                "OP_ANIME.bin-【next [1-4]】",
+                "OP_ANIME.bin-【next [1-5]】",
+                "OP_ANIME.bin-【next [1-6]】",
+                "OP_ANIME.bin-【next [2-0]】",
+                "OP_ANIME.bin-【next [4-0]】",
+                "OP_ANIME.bin-【next [4-1]】",
+                "OP_ANIME.bin-【next [4-2]】",
+                "OP_ANIME.bin-【next [4-5]】",
+                "OP_ANIME.bin-【next [4-6]】",
+                "OP_ANIME.bin-【next [4-7]】",
+                "OP_ANIME.bin-【next [5-0]】",
+                "OP_ANIME.bin-【next [5-1]】",
+                "OP_ANIME.bin-【next [5-2]】",
+                "OP_ANIME.bin-【next [5-3]】",
+                "OP_ANIME.bin-【next [5-4]】",
+                "OP_ANIME.bin-【next [5-5]】",
+                "OP_ANIME.bin-【next [5-6]】",
+                "OP_ANIME.bin-【next [5-7]】",
+                "OP_ANIME.bin-【next [5-8]】",
+                "OP_ANIME.bin-【next [5-9]】",
+                "OP_ANIME.bin-【next [5-10]】"
+            ],
+            "usedFlag": true
+        },
+        "0-1": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    0.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    1.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    2.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    3.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    4.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    5.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    6.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    7.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    8.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    9.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    10.0
+                ],
+                [
+                    0,
+                    "ShowMesh",
+                    11.0
+                ]
+            ],
+            "usedList": [
+                "OP.bin-【N_ADD_OBJ [0-1]】",
+                "COMIC999.bin-【N_ADD_OBJ [0-1]】"
+            ],
+            "usedFlag": true
+        },
+        "0-2": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    1.0
+                ]
+            ],
+            "usedList": [
+                "OP.bin-【N_ADD_OBJ [0-2]】",
+                "COMIC999.bin-【N_ADD_OBJ [0-2]】"
+            ],
+            "usedFlag": true
+        },
+        "0-3": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    2.0
+                ]
+            ],
+            "usedList": [
+                "OP.bin-【N_ADD_OBJ [0-3]】",
+                "COMIC999.bin-【N_ADD_OBJ [0-3]】"
+            ],
+            "usedFlag": true
+        },
+        "0-4": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "ShowMesh",
+                    7.0
+                ],
+                [
+                    0,
+                    "HideMesh",
+                    9.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_CHANGE_ANIME [0-4]】"
+            ],
+            "usedFlag": true
+        },
+        "0-5": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    0.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    3.0,
+                    3.0,
+                    1.0,
+                    1.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    -110.0,
+                    -50.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [0-5]】"
+            ],
+            "usedFlag": true
+        },
+        "0-6": {
+            "delay": 30,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Pos",
+                    145.0,
+                    -78.0,
+                    0.0
+                ],
+                [
+                    30,
+                    "Tx",
+                    1.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    15.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [0-6]】"
+            ],
+            "usedFlag": true
+        },
+        "0-7": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Pos",
+                    120.0,
+                    55.0,
+                    0.0
+                ],
+                [
+                    45,
+                    "Tx",
+                    2.0
+                ],
+                [
+                    45,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [0-7]】"
+            ],
+            "usedFlag": true
+        },
+        "0-8": {
+            "delay": 90,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Pos",
+                    260.0,
+                    95.0,
+                    0.0
+                ],
+                [
+                    55,
+                    "Tx",
+                    3.0
+                ],
+                [
+                    55,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [0-8]】"
+            ],
+            "usedFlag": true
+        },
+        "0-9": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    0.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    3.0,
+                    3.0,
+                    1.0,
+                    1.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    -110.0,
+                    -100.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "COMIC998.bin-【N_ADD_OBJ [0-9]】",
+                "COMIC999.bin-【N_ADD_OBJ [0-9]】"
+            ],
+            "usedFlag": true
+        },
+        "0-10": {
+            "delay": 30,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Pos",
+                    145.0,
+                    -128.0,
+                    0.0
+                ],
+                [
+                    30,
+                    "Tx",
+                    1.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    15.0
+                ]
+            ],
+            "usedList": [
+                "COMIC998.bin-【N_ADD_OBJ [0-10]】",
+                "COMIC999.bin-【N_ADD_OBJ [0-10]】"
+            ],
+            "usedFlag": true
+        },
+        "0-11": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Pos",
+                    120.0,
+                    5.0,
+                    0.0
+                ],
+                [
+                    45,
+                    "Tx",
+                    2.0
+                ],
+                [
+                    45,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COMIC998.bin-【N_ADD_OBJ [0-11]】",
+                "COMIC999.bin-【N_ADD_OBJ [0-11]】"
+            ],
+            "usedFlag": true
+        },
+        "0-12": {
+            "delay": 90,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Pos",
+                    260.0,
+                    45.0,
+                    0.0
+                ],
+                [
+                    55,
+                    "Tx",
+                    3.0
+                ],
+                [
+                    55,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COMIC998.bin-【N_ADD_OBJ [0-12]】",
+                "COMIC999.bin-【N_ADD_OBJ [0-12]】"
+            ],
+            "usedFlag": true
+        },
+        "1-0": {
+            "delay": 300,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    4.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    -250.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "MoveX",
+                    -200.0,
+                    300.0,
+                    0.0
+                ],
+                [
+                    300,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [1-0]】"
+            ],
+            "usedFlag": true
+        },
+        "1-1": {
+            "delay": 300,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    5.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    200.0,
+                    50.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "MoveY",
+                    0.0,
+                    300.0,
+                    0.0
+                ],
+                [
+                    300,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [1-1]】"
+            ],
+            "usedFlag": true
+        },
+        "1-2": {
+            "delay": 300,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    7.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    -200.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "MoveX",
+                    -250.0,
+                    300.0,
+                    0.0
+                ],
+                [
+                    300,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [1-2]】"
+            ],
+            "usedFlag": true
+        },
+        "1-3": {
+            "delay": 300,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    6.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    250.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "MoveX",
+                    200.0,
+                    300.0,
+                    0.0
+                ],
+                [
+                    300,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [1-3]】"
+            ],
+            "usedFlag": true
+        },
+        "1-4": {
+            "delay": 360,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    8.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    -200.0,
+                    50.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "MoveY",
+                    0.0,
+                    360.0,
+                    0.0
+                ],
+                [
+                    360,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [1-4]】"
+            ],
+            "usedFlag": true
+        },
+        "1-5": {
+            "delay": 460,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    30,
+                    "Tx",
+                    9.0
+                ],
+                [
+                    30,
+                    "TxSize",
+                    2.0,
+                    2.0,
+                    1.0,
+                    1.0,
+                    30.0
+                ],
+                [
+                    60,
+                    "PlaySE",
+                    0.0,
+                    0.0
+                ],
+                [
+                    90,
+                    "PlaySE",
+                    1.0,
+                    0.0
+                ],
+                [
+                    430,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    30.0
+                ],
+                [
+                    460,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [1-5]】"
+            ],
+            "usedFlag": true
+        },
+        "1-6": {
+            "delay": 460,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    10.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    2.0,
+                    2.0,
+                    1.05,
+                    1.05,
+                    10.0
+                ],
+                [
+                    10,
+                    "TxSize",
+                    1.05,
+                    1.05,
+                    1.0,
+                    1.0,
+                    360.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [1-6]】"
+            ],
+            "usedFlag": true
+        },
+        "2-0": {
+            "delay": 240,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    4.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    -200.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "ColorALL",
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "MoveX",
+                    -200.0,
+                    -50.0,
+                    240.0
+                ],
+                [
+                    240,
+                    "End"
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-0": {
+            "delay": 600,
+            "nextSection": "3-0",
+            "scriptList": [],
+            "usedList": [
+                "OP_ANIME.bin-【next [3-0]】",
+                "OP_ANIME.bin-【next [3-1]】",
+                "OP_ANIME.bin-【next [3-2]】",
+                "OP_ANIME.bin-【next [3-3]】",
+                "OP_ANIME.bin-【next [3-4]】",
+                "OP_ANIME.bin-【next [3-5]】",
+                "OP_ANIME.bin-【next [3-6]】",
+                "OP_ANIME.bin-【next [3-7]】"
+            ],
+            "usedFlag": true
+        },
+        "3-1": {
+            "delay": 1,
+            "nextSection": "3-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    3.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [3-1]】"
+            ],
+            "usedFlag": true
+        },
+        "3-2": {
+            "delay": 1,
+            "nextSection": "3-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    4.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [3-2]】"
+            ],
+            "usedFlag": true
+        },
+        "3-3": {
+            "delay": 1,
+            "nextSection": "3-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    6.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [3-3]】"
+            ],
+            "usedFlag": true
+        },
+        "3-4": {
+            "delay": 1,
+            "nextSection": "3-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    8.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [3-4]】"
+            ],
+            "usedFlag": true
+        },
+        "3-5": {
+            "delay": 1,
+            "nextSection": "3-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    9.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [3-5]】"
+            ],
+            "usedFlag": true
+        },
+        "3-6": {
+            "delay": 1,
+            "nextSection": "3-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [3-6]】"
+            ],
+            "usedFlag": true
+        },
+        "3-7": {
+            "delay": 1,
+            "nextSection": "3-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    12.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [3-7]】"
+            ],
+            "usedFlag": true
+        },
+        "4-0": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    5.0
+                ],
+                [
+                    0,
+                    "LLoopZ",
+                    200.0,
+                    -200.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "LLoopY",
+                    0.0,
+                    2.0,
+                    540.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [4-0]】"
+            ],
+            "usedFlag": true
+        },
+        "4-1": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    5.0
+                ],
+                [
+                    0,
+                    "LLoopZ",
+                    200.0,
+                    -200.0,
+                    45.0
+                ],
+                [
+                    0,
+                    "LLoopY",
+                    0.0,
+                    2.5,
+                    600.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [4-1]】"
+            ],
+            "usedFlag": true
+        },
+        "4-2": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    7.0
+                ],
+                [
+                    0,
+                    "LLoopZ",
+                    0.0,
+                    60.0,
+                    10.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "4-3": {
+            "delay": 1,
+            "nextSection": "4-4",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    11.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [4-3]】"
+            ],
+            "usedFlag": true
+        },
+        "4-4": {
+            "delay": 21,
+            "nextSection": "4-4",
+            "scriptList": [
+                [
+                    0,
+                    "LPos",
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    2,
+                    "LPos",
+                    0.0,
+                    -100.0,
+                    0.0
+                ],
+                [
+                    4,
+                    "LPos",
+                    0.0,
+                    -200.0,
+                    0.0
+                ],
+                [
+                    6,
+                    "LPos",
+                    0.0,
+                    -300.0,
+                    0.0
+                ],
+                [
+                    8,
+                    "LPos",
+                    0.0,
+                    -400.0,
+                    0.0
+                ],
+                [
+                    10,
+                    "LPos",
+                    0.0,
+                    -500.0,
+                    0.0
+                ],
+                [
+                    12,
+                    "LPos",
+                    0.0,
+                    -600.0,
+                    0.0
+                ],
+                [
+                    14,
+                    "LPos",
+                    0.0,
+                    -700.0,
+                    0.0
+                ],
+                [
+                    16,
+                    "LPos",
+                    0.0,
+                    -800.0,
+                    0.0
+                ],
+                [
+                    18,
+                    "LPos",
+                    0.0,
+                    -900.0,
+                    0.0
+                ],
+                [
+                    20,
+                    "LPos",
+                    0.0,
+                    -1000.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "OP_ANIME.bin-【next [4-3]】",
+                "OP_ANIME.bin-【next [4-4]】"
+            ],
+            "usedFlag": true
+        },
+        "4-5": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    13.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [4-5]】"
+            ],
+            "usedFlag": true
+        },
+        "4-6": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    14.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [4-6]】"
+            ],
+            "usedFlag": true
+        },
+        "4-7": {
+            "delay": 1,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    0,
+                    "Set3DObj",
+                    15.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [4-7]】"
+            ],
+            "usedFlag": true
+        },
+        "5-0": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    30,
+                    "Tx",
+                    11.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    30,
+                    "Pos",
+                    0.0,
+                    120.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [5-0]】"
+            ],
+            "usedFlag": true
+        },
+        "5-1": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    30,
+                    "Tx",
+                    12.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    30,
+                    "Pos",
+                    75.0,
+                    180.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [5-1]】"
+            ],
+            "usedFlag": true
+        },
+        "5-2": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    30,
+                    "Tx",
+                    13.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    30,
+                    "Pos",
+                    -100.0,
+                    175.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [5-2]】"
+            ],
+            "usedFlag": true
+        },
+        "5-3": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    30,
+                    "Tx",
+                    14.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    30,
+                    "Pos",
+                    96.0,
+                    175.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [5-3]】"
+            ],
+            "usedFlag": true
+        },
+        "5-4": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    30,
+                    "Tx",
+                    15.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    30,
+                    "Pos",
+                    -140.0,
+                    175.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [5-4]】"
+            ],
+            "usedFlag": true
+        },
+        "5-5": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    30,
+                    "Tx",
+                    16.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    30,
+                    "Pos",
+                    80.0,
+                    175.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [5-5]】"
+            ],
+            "usedFlag": true
+        },
+        "5-6": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    30,
+                    "Tx",
+                    17.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [5-6]】"
+            ],
+            "usedFlag": true
+        },
+        "5-7": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    30,
+                    "Tx",
+                    18.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [5-7]】"
+            ],
+            "usedFlag": true
+        },
+        "5-8": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    30,
+                    "Tx",
+                    19.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [5-8]】"
+            ],
+            "usedFlag": true
+        },
+        "5-9": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    30,
+                    "Tx",
+                    20.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [5-9]】"
+            ],
+            "usedFlag": true
+        },
+        "5-10": {
+            "delay": 60,
+            "nextSection": "0-0",
+            "scriptList": [
+                [
+                    30,
+                    "Tx",
+                    21.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ]
+            ],
+            "usedList": [
+                "COMIC999.bin-【N_ADD_OBJ [5-10]】"
+            ],
+            "usedFlag": true
+        }
+    }
+}
