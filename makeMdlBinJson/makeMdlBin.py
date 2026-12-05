@@ -37,6 +37,7 @@ lsBtlScript = {
     "RAIL022": 3, # 二人バトル京津線
 }
 
+TRACK_BOMB = "TRACK_BOMB"
 N_ADD_OBJ = "N_ADD_OBJ"
 N_CHANGE_ANIME = "N_CHANGE_ANIME"
 ADD_OBJ = "ADD_OBJ"
@@ -48,6 +49,7 @@ TRAIN_ANIME_CHANGE = "TRAIN_ANIME_CHANGE"
 AMB_ANIME = "AMB_ANIME"
 
 MDLBIN_COMICSCRIPT = [
+    TRACK_BOMB,
     N_ADD_OBJ,
     N_CHANGE_ANIME,
     ADD_OBJ,
@@ -62,6 +64,12 @@ MDLBIN_SCRIPT = [
     IS_TRAIN_HIT,
     ADD_OBJ
 ]
+
+def searchMdlBinInfo(game, binScript):
+    mdlBinInfo = next((item for item in mdlBinInfoList if item.get("binName") == "{}/{}".format(game, binScript)), None)
+    if mdlBinInfo is None:
+        print("[WARNING] 探せないmdlBin:", "{}/{}".format(game, binScript))
+    return mdlBinInfo
 
 def decryptScript(scriptPath, game, baseBinList, binScriptSectionList, binAnimeList=None):
     try:
@@ -183,8 +191,20 @@ def decryptScript(scriptPath, game, baseBinList, binScriptSectionList, binAnimeL
 def setMdlBinInfoByComicScript(comicCmdList, comicScriptFile, game, baseBinList, binScriptSectionList, binAnimeList, n_add_dict):
     global mdlBinInfoList
 
+    # TRACK_BOMB (LS/BS)
+    if comicCmdList[0] == TRACK_BOMB:
+        if game in ["LS", "BS"]:
+            fileIndex = 0
+            binSectionList = binScriptSectionList[fileIndex]
+            binFileName = baseBinList[fileIndex]
+            if game == "LS":
+                section = "0-66"
+            else:
+                section = "0-25"
+        else:
+            return
     # N_ADD_OBJ
-    if comicCmdList[0] == N_ADD_OBJ:
+    elif comicCmdList[0] == N_ADD_OBJ:
         fileIndex = int(comicCmdList[2])
         n_add_dict[int(comicCmdList[1])] = fileIndex
         binSectionList = binScriptSectionList[fileIndex]
@@ -220,13 +240,13 @@ def setMdlBinInfoByComicScript(comicCmdList, comicScriptFile, game, baseBinList,
 
     if section not in binSectionList:
         print("[WARNING] file:{} cmd:{}".format(comicScriptFile, comicCmdList))
-        print("[WARNING] section:{}は、{}にありません".format(section, binFileName))
+        print("[WARNING] section:{}, {}".format(section, binFileName))
     else:
-        mdlBinInfo = next((item for item in mdlBinInfoList if item.get("binName") == "{}/{}".format(game, binFileName)), None)
+        mdlBinInfo = searchMdlBinInfo(game, binFileName)
         if mdlBinInfo is not None:
             comic = "{}-【{} [{}]】".format(comicScriptFile, comicCmdList[0], section)
-            if comic not in mdlBinInfo[section]["usedList"]:
-                mdlBinInfo[section]["usedList"].append(comic)
+            if comic not in mdlBinInfo["data"][section]["usedList"]:
+                mdlBinInfo["data"][section]["usedList"].append(comic)
         else:
             print("[WARNING] 探せないMDLBIN!", "{}/{}".format(game, binFileName))
 
@@ -243,11 +263,11 @@ def setMdlBinInfoByScript(sourceSection, scriptData, scriptFile, game):
     elif cmdList[scriptData[1]] == ADD_OBJ:
         nextSection = "{}-{}".format(int(scriptData[4]), int(scriptData[5]))
 
-    mdlBinInfo = next((item for item in mdlBinInfoList if item.get("binName") == "{}/{}".format(game, scriptFile)), None)
+    mdlBinInfo = searchMdlBinInfo(game, scriptFile)
     if mdlBinInfo is not None:
         mdlBinScript = "{}-【{} [{}]】".format(scriptFile, cmdList[scriptData[1]], sourceSection)
-        if mdlBinScript not in mdlBinInfo[nextSection]["usedList"]:
-            mdlBinInfo[nextSection]["usedList"].append(mdlBinScript)
+        if mdlBinScript not in mdlBinInfo["data"][nextSection]["usedList"]:
+            mdlBinInfo["data"][nextSection]["usedList"].append(mdlBinScript)
     else:
         print("[WARNING] 探せないMDLBIN!", "{}/{}".format(game, scriptFile))
 
@@ -291,37 +311,38 @@ def readScript(script, game, railDecryptFile):
                 mdlBinInfo = {
                     "binName": "{}/{}".format(game, binScript)
                 }
+                imgSizeList = mdlBinDecryptFile.imgSizeList
+                imgList = mdlBinDecryptFile.imgList
+                imageNameList = [
+                    imgList[n[0]]["imgName"] if n[0] >= 0 and n[0] < len(imgList) else ""
+                    for n in imgSizeList
+                ]
+                mdlBinInfo["imgList"] = imageNameList
+
+                smfList = mdlBinDecryptFile.smfList
+                mdlBinInfo["smfList"] = smfList
+
+                wavList = mdlBinDecryptFile.wavList
+                wavNameList = [n[0] for n in wavList]
+                mdlBinInfo["wavList"] = wavNameList
+
+                mdlBinInfo["data"] = {}
                 mdlBinInfoList.append(mdlBinInfo)
 
-            imgSizeList = mdlBinDecryptFile.imgSizeList
-            imgList = mdlBinDecryptFile.imgList
-            imageNameList = [
-                imgList[n[0]]["imgName"] if n[0] >= 0 and n[0] < len(imgList) else "" 
-                for n in imgSizeList
-            ]
-            mdlBinInfo["imgList"] = imageNameList
-
-            smfList = mdlBinDecryptFile.smfList
-            mdlBinInfo["smfList"] = smfList
-            
-            wavList = mdlBinDecryptFile.wavList
-            wavNameList = [n[0] for n in wavList]
-            mdlBinInfo["wavList"] = wavNameList
-            
             sectionList = []
             for num, scriptDataInfoList in enumerate(mdlBinDecryptFile.scriptDataAllInfoList):
                 for listNum, scriptDataInfo in enumerate(scriptDataInfoList):
                     section = "{}-{}".format(num, listNum)
                     sectionList.append(section)
-                    if section not in mdlBinInfo:
-                        mdlBinInfo[section] = {}
+                    if section not in mdlBinInfo["data"]:
+                        mdlBinInfo["data"][section] = {}
 
                     headerInfo = scriptDataInfo[0]
-                    mdlBinInfo[section]["delay"] = headerInfo[0]
+                    mdlBinInfo["data"][section]["delay"] = headerInfo[0]
                     nextSection = "{}-{}".format(headerInfo[1], headerInfo[2])
-                    mdlBinInfo[section]["nextSection"] = nextSection
+                    mdlBinInfo["data"][section]["nextSection"] = nextSection
 
-                    mdlBinInfo[section]["scriptList"] = []
+                    mdlBinInfo["data"][section]["scriptList"] = []
                     for scriptData in scriptDataInfo[1:]:
                         scriptInfo = [
                             scriptData[0], cmdList[scriptData[1]]
@@ -329,15 +350,15 @@ def readScript(script, game, railDecryptFile):
                         paramCnt = scriptData[2]
                         for i in range(paramCnt):
                             scriptInfo.append(scriptData[4 + i])
-                        mdlBinInfo[section]["scriptList"].append(scriptInfo)
+                        mdlBinInfo["data"][section]["scriptList"].append(scriptInfo)
 
-                    if "usedList" not in mdlBinInfo[section]:
-                        mdlBinInfo[section]["usedList"] = []
+                    if "usedList" not in mdlBinInfo["data"][section]:
+                        mdlBinInfo["data"][section]["usedList"] = []
                     if section == "0-0":
                         initSection = "{}-【init [{}]】".format(os.path.basename(binScript), section)
-                        if initSection not in mdlBinInfo[section]["usedList"]:
-                            mdlBinInfo[section]["usedList"].append(initSection)
-            
+                        if initSection not in mdlBinInfo["data"][section]["usedList"]:
+                            mdlBinInfo["data"][section]["usedList"].append(initSection)
+
             for num, scriptDataInfoList in enumerate(mdlBinDecryptFile.scriptDataAllInfoList):
                 for listNum, scriptDataInfo in enumerate(scriptDataInfoList):
                     for scriptData in scriptDataInfo[1:]:
@@ -364,13 +385,15 @@ def readScript(script, game, railDecryptFile):
             section = "{}-{}".format(binAnimeList[1], binAnimeList[2])
             binFileName = baseBinList[fileIndex]
             if section not in binSectionList:
-                print("[WARNING] section:{}は、{}にありません".format(section, binFileName))
+                print("[WARNING] section:{}, {}".format(section, binFileName))
             else:
-                mdlBinInfo = next((item for item in mdlBinInfoList if item.get("binName") == "{}/{}".format(game, binFileName)), None)
+                mdlBinInfo = searchMdlBinInfo(game, binFileName)
                 if mdlBinInfo is not None:
                     anime = "{}-【BIN_ANIME [{}]】".format(os.path.basename(script), section)
-                    if anime not in mdlBinInfo[section]["usedList"]:
-                        mdlBinInfo[section]["usedList"].append(anime)
+                    if anime not in mdlBinInfo["data"][section]["usedList"]:
+                        mdlBinInfo["data"][section]["usedList"].append(anime)
+                else:
+                    print("[WARNING] BIN_ANIME add Fail...")
 
     if railDecryptFile is not None:
         for comicScript in railDecryptFile.comicScriptList:
@@ -391,13 +414,15 @@ def readScript(script, game, railDecryptFile):
                     for tempInfo in tempList:
                         section = "{}-{}".format(tempInfo[0], tempInfo[1])
                         if section not in binSectionList:
-                            print("[WARNING] section:{}は、{}にありません".format(section, binFileName))
+                            print("[WARNING] section:{}, {}".format(section, binFileName))
                         else:
-                            mdlBinInfo = next((item for item in mdlBinInfoList if item.get("binName") == "{}/{}".format(game, binFileName)), None)
+                            mdlBinInfo = searchMdlBinInfo(game, binFileName)
                             if mdlBinInfo is not None:
                                 smf = "SMF[{}]-【ANIME [{}]】".format(smfName, section)
-                                if smf not in mdlBinInfo[section]["usedList"]:
-                                    mdlBinInfo[section]["usedList"].append(smf)
+                                if smf not in mdlBinInfo["data"][section]["usedList"]:
+                                    mdlBinInfo["data"][section]["usedList"].append(smf)
+                            else:
+                                print("[WARNING] LS SMF add Fail...")
 
             for ambInfo in railDecryptFile.ambList:
                 if ambInfo[4] != -1:
@@ -412,13 +437,15 @@ def readScript(script, game, railDecryptFile):
                     binFileName = baseBinList[fileIndex]
                     section = "{}-{}".format(ambInfo[3], ambInfo[4])
                     if section not in binSectionList:
-                        print("[WARNING] section:{}は、{}にありません".format(section, binFileName))
+                        print("[WARNING] section:{}, {}".format(section, binFileName))
                     else:
-                        mdlBinInfo = next((item for item in mdlBinInfoList if item.get("binName") == "{}/{}".format(game, binFileName)), None)
+                        mdlBinInfo = searchMdlBinInfo(game, binFileName)
                         if mdlBinInfo is not None:
                             rail = "RAIL_NO.{}_{}-【ANIME [{}]】".format(railNo, railPos, section)
-                            if rail not in mdlBinInfo[section]["usedList"]:
-                                mdlBinInfo[section]["usedList"].append(rail)
+                            if rail not in mdlBinInfo["data"][section]["usedList"]:
+                                mdlBinInfo["data"][section]["usedList"].append(rail)
+                        else:
+                            print("[WARNING] LS RailNo add Fail...")
         elif game == "BS":
             fileIndex = 0
             binSectionList = binScriptSectionList[fileIndex]
@@ -431,13 +458,15 @@ def readScript(script, game, railDecryptFile):
                     for tempInfo in tempList:
                         section = "{}-{}".format(tempInfo[1], tempInfo[2])
                         if section not in binSectionList:
-                            print("[WARNING] section:{}は、{}にありません".format(section, binFileName))
+                            print("[WARNING] section:{}, {}".format(section, binFileName))
                         else:
-                            mdlBinInfo = next((item for item in mdlBinInfoList if item.get("binName") == "{}/{}".format(game, binFileName)), None)
+                            mdlBinInfo = searchMdlBinInfo(game, binFileName)
                             if mdlBinInfo is not None:
                                 smf = "SMF[{}]-【ANIME [{}]】".format(smfName, section)
-                                if smf not in mdlBinInfo[section]["usedList"]:
-                                    mdlBinInfo[section]["usedList"].append(smf)
+                                if smf not in mdlBinInfo["data"][section]["usedList"]:
+                                    mdlBinInfo["data"][section]["usedList"].append(smf)
+                            else:
+                                print("[WARNING] BS SMF add Fail...")
             
             for else3Info in railDecryptFile.else3List:
                 railNo = else3Info[0]
@@ -450,13 +479,15 @@ def readScript(script, game, railDecryptFile):
                     railPos = tempInfo[0]
                     section = "{}-{}".format(tempInfo[3], tempInfo[4])
                     if section not in binSectionList:
-                        print("[WARNING] section:{}は、{}にありません".format(section, binFileName))
+                        print("[WARNING] section:{}, {}".format(section, binFileName))
                     else:
-                        mdlBinInfo = next((item for item in mdlBinInfoList if item.get("binName") == "{}/{}".format(game, binFileName)), None)
+                        mdlBinInfo = searchMdlBinInfo(game, binFileName)
                         if mdlBinInfo is not None:
                             rail = "RAIL_NO.{}_{}-【ANIME [{}]】".format(railNo, railPos, section)
-                            if rail not in mdlBinInfo[section]["usedList"]:
-                                mdlBinInfo[section]["usedList"].append(rail)
+                            if rail not in mdlBinInfo["data"][section]["usedList"]:
+                                mdlBinInfo["data"][section]["usedList"].append(rail)
+                        else:
+                            print("[WARNING] BS RailNo add Fail...")
     # OP_ANIME.bin
     else:
         for comicScript in ["OP.bin", "COMIC998.bin", "COMIC999.bin"]:
@@ -472,14 +503,17 @@ def setMdlBinUsedInfo(allBinScriptPathList):
     for binFilePath in allBinScriptPathList:
         mdlBinDecryptFile = MdlBinDecrypt(binFilePath, cmdList)
         if mdlBinDecryptFile.open():
-            mdlBinInfo = next((item for item in mdlBinInfoList if item.get("binName") == "{}/{}".format(game, os.path.basename(binFilePath))), None)
+            game = binFilePath.split("/")[-3]
+            binFile = binFilePath.split("/")[-1]
+            mdlBinInfo = searchMdlBinInfo(game, binFile)
             for num, scriptDataInfoList in enumerate(mdlBinDecryptFile.scriptDataAllInfoList):
                 for listNum, scriptDataInfo in enumerate(scriptDataInfoList):
                     section = "{}-{}".format(num, listNum)
-                    if "usedFlag" not in mdlBinInfo[section]:
-                        mdlBinInfo[section]["usedFlag"] = True
-                        if len(mdlBinInfo[section]["usedList"]) == 0:
-                            mdlBinInfo[section]["usedFlag"] = False
+
+                    if "usedFlag" not in mdlBinInfo["data"][section]:
+                        mdlBinInfo["data"][section]["usedFlag"] = True
+                        if len(mdlBinInfo["data"][section]["usedList"]) == 0:
+                            mdlBinInfo["data"][section]["usedFlag"] = False
 
             for num, scriptDataInfoList in enumerate(mdlBinDecryptFile.scriptDataAllInfoList):
                 for listNum, scriptDataInfo in enumerate(scriptDataInfoList):
@@ -487,12 +521,12 @@ def setMdlBinUsedInfo(allBinScriptPathList):
                     headerInfo = scriptDataInfo[0]
                     nextSection = "{}-{}".format(headerInfo[1], headerInfo[2])
                     nextSectionDesc = "{}-【next [{}]】".format(os.path.basename(binFilePath), section)
-                    if nextSectionDesc not in mdlBinInfo[nextSection]["usedList"]:
-                        mdlBinInfo[nextSection]["usedList"].append(nextSectionDesc)
+                    if nextSectionDesc not in mdlBinInfo["data"][nextSection]["usedList"]:
+                        mdlBinInfo["data"][nextSection]["usedList"].append(nextSectionDesc)
 
                     if section != nextSection:
-                        if mdlBinInfo[section]["usedFlag"] and not mdlBinInfo[nextSection]["usedFlag"]:
-                            mdlBinInfo[nextSection]["usedFlag"] = mdlBinInfo[section]["usedFlag"]
+                        if mdlBinInfo["data"][section]["usedFlag"] and not mdlBinInfo["data"][nextSection]["usedFlag"]:
+                            mdlBinInfo["data"][nextSection]["usedFlag"] = mdlBinInfo["data"][section]["usedFlag"]
 
 def readRailScript(railScript, game):
     path = os.path.join(os.getcwd(), railScript)
@@ -518,17 +552,19 @@ gameList = [
     "CS",
     "RS",
 ]
-
+allBinScriptPathList = []
 for game in gameList:
     if game == "LS":
-        readScript("{0}/{1}/bin/OP_ANIME.bin".format(binPath, game), game, None)
+        readBinScriptPathList = readScript("{0}/{1}/bin/OP_ANIME.bin".format(binPath, game), game, None)
+        allBinScriptPathList.extend(readBinScriptPathList)
 
-    allBinScriptPathList = []
     gamePath = "{0}/{1}/RAIL".format(binPath, game)
     for file in os.listdir(gamePath):
         readBinScriptPathList = readRailScript(os.path.join(gamePath, file), game)
         allBinScriptPathList.extend(readBinScriptPathList)
-    setMdlBinUsedInfo(list(set(allBinScriptPathList)))
 
-with open("mdlBin.json", "w", encoding="utf-8") as w:
-    json.dump(mdlBinInfoList, w, ensure_ascii=False, indent=4)
+setMdlBinUsedInfo(list(set(allBinScriptPathList)))
+for mdlBinInfo in mdlBinInfoList:
+    os.makedirs(os.path.dirname(mdlBinInfo["binName"]), exist_ok=True)
+    with open("{}.json".format(os.path.splitext(mdlBinInfo["binName"])[0]), "w", encoding="utf-8") as w:
+        json.dump(mdlBinInfo, w, ensure_ascii=False, indent=4)

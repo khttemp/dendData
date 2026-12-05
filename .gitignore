@@ -9,6 +9,7 @@ mdl/make
 makeGraph/*/*.pdf
 makeGraph/*/*.ini
 makeMdlBinJson/*.ini
+makeMdlBinJson/*/*.json
 makeSff/*.tga
 makeSff/*.png
 makeSff/*.SFF
