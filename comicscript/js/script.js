@@ -353,7 +353,6 @@ function createScriptTable(num, element) {
     const railNum = select.value;
     const railInfo = railInfoList[railNum];
     const scriptInfoList = railInfo.railInfo.scriptList[num];
-    console.log(scriptInfoList)
     const dataRows = scriptInfoList.map(scriptInfo => {
         const dataRow = scriptInfo.map((cmd, index) =>
             index == 0 ?
