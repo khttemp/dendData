@@ -8,7 +8,7 @@ makeComicJson/*/*.ini
 mdl/make
 makeGraph/*/*.pdf
 makeGraph/*/*.ini
-makeMdlBin/*.ini
+makeMdlBinJson/*.ini
 makeSff/*.tga
 makeSff/*.png
 makeSff/*.SFF
