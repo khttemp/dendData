@@ -14492,7 +14492,7 @@ const CMD = {
         "num": 104,
         "comicscript": ["LS", "BS", "CS", "RS"],
         "description": "【LS、BS、CS、RS】" + newLine
-                    + "ゴールの文字（FINISH）を見せる",
+                    + "ゴールの文字（FINISH）を見せる。COUNT.BINの[1-0]を使う",
         "LS_comic": [
             "COMIC012.BIN",
             "COMIC209.BIN",
