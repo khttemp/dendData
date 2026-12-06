@@ -1,0 +1,1283 @@
+{
+    "binName": "RS/COUNT.bin",
+    "imgList": [
+        "count.tga",
+        "count.tga",
+        "count.tga",
+        "count.tga",
+        "count.tga",
+        "count.tga",
+        "D3_Finish.png",
+        "D3_Finish.png",
+        "PauseMenu.tga",
+        "PauseMenu.tga",
+        "PauseMenu.tga",
+        "PauseMenu.tga",
+        "PauseMenu.tga",
+        "PauseMenu.tga",
+        "Bornus3.tga",
+        "D3_Finish.png"
+    ],
+    "smfList": [],
+    "wavList": [],
+    "data": {
+        "0-0": {
+            "delay": 60,
+            "nextSection": "0-1",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    -1.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【init [0-0]】"
+            ],
+            "usedFlag": true
+        },
+        "0-1": {
+            "delay": 150,
+            "nextSection": "0-2",
+            "scriptList": [
+                [
+                    0,
+                    "PlaySE",
+                    0.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [0-0]】"
+            ],
+            "usedFlag": true
+        },
+        "0-2": {
+            "delay": 90,
+            "nextSection": "0-3",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    0.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    3.0,
+                    2.5,
+                    2.0,
+                    2.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    1.0,
+                    0.0
+                ],
+                [
+                    80,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [0-1]】"
+            ],
+            "usedFlag": true
+        },
+        "0-3": {
+            "delay": 60,
+            "nextSection": "0-4",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    1.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    3.0,
+                    2.5,
+                    2.0,
+                    2.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    2.0,
+                    0.0
+                ],
+                [
+                    50,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [0-2]】"
+            ],
+            "usedFlag": true
+        },
+        "0-4": {
+            "delay": 60,
+            "nextSection": "0-5",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    2.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    3.0,
+                    2.5,
+                    2.0,
+                    2.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    3.0,
+                    0.0
+                ],
+                [
+                    50,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [0-3]】"
+            ],
+            "usedFlag": true
+        },
+        "0-5": {
+            "delay": 60,
+            "nextSection": "0-6",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    3.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    3.0,
+                    2.5,
+                    2.0,
+                    2.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    4.0,
+                    0.0
+                ],
+                [
+                    50,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [0-4]】"
+            ],
+            "usedFlag": true
+        },
+        "0-6": {
+            "delay": 60,
+            "nextSection": "0-7",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    4.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    3.0,
+                    2.5,
+                    2.0,
+                    2.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    5.0,
+                    0.0
+                ],
+                [
+                    50,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [0-5]】"
+            ],
+            "usedFlag": true
+        },
+        "0-7": {
+            "delay": 90,
+            "nextSection": "-1--1",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    5.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    2.0,
+                    2.0,
+                    3.0,
+                    3.0,
+                    60.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    60.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    6.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "RACE_START"
+                ],
+                [
+                    90,
+                    "STAGE_BGM"
+                ],
+                [
+                    90,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [0-6]】"
+            ],
+            "usedFlag": true
+        },
+        "1-0": {
+            "delay": 150,
+            "nextSection": "-1--1",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    6.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    2.0,
+                    2.0,
+                    1.0,
+                    1.0,
+                    10.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    10.0
+                ],
+                [
+                    120,
+                    "TxSize",
+                    1.0,
+                    1.0,
+                    3.0,
+                    3.0,
+                    30.0
+                ],
+                [
+                    120,
+                    "Alpha",
+                    -1.0,
+                    0.0,
+                    30.0
+                ],
+                [
+                    150,
+                    "RACE_END"
+                ],
+                [
+                    150,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "comic2990.bin-【ShowGoal [1-0]】",
+                "comic3248.bin-【ShowGoal [1-0]】",
+                "comic3301.bin-【ShowGoal [1-0]】",
+                "comic3472.bin-【ShowGoal [1-0]】"
+            ],
+            "usedFlag": true
+        },
+        "1-1": {
+            "delay": 300,
+            "nextSection": "-1--1",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    7.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    2.0,
+                    2.0,
+                    1.0,
+                    1.0,
+                    10.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    10.0
+                ],
+                [
+                    180,
+                    "TxSize",
+                    1.0,
+                    1.0,
+                    3.0,
+                    3.0,
+                    30.0
+                ],
+                [
+                    180,
+                    "Alpha",
+                    -1.0,
+                    0.0,
+                    30.0
+                ],
+                [
+                    240,
+                    "FADE_STAGE_BGM"
+                ],
+                [
+                    300,
+                    "CHANGE_SCENE",
+                    0.0
+                ],
+                [
+                    300,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "自走不能"
+            ],
+            "usedFlag": true
+        },
+        "1-2": {
+            "delay": 300,
+            "nextSection": "-1--1",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    15.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    2.0,
+                    2.0,
+                    1.0,
+                    1.0,
+                    10.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    10.0
+                ],
+                [
+                    180,
+                    "TxSize",
+                    1.0,
+                    1.0,
+                    3.0,
+                    3.0,
+                    30.0
+                ],
+                [
+                    180,
+                    "Alpha",
+                    -1.0,
+                    0.0,
+                    30.0
+                ],
+                [
+                    240,
+                    "FADE_STAGE_BGM"
+                ],
+                [
+                    300,
+                    "CHANGE_SCENE",
+                    0.0
+                ],
+                [
+                    300,
+                    "End"
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "2-0": {
+            "delay": 60,
+            "nextSection": "2-2",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    -1.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "2-1": {
+            "delay": 120,
+            "nextSection": "2-2",
+            "scriptList": [
+                [
+                    0,
+                    "PlaySE",
+                    7.0,
+                    0.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "2-2": {
+            "delay": 210,
+            "nextSection": "2-3",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    14.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    0.9,
+                    0.9,
+                    1.0,
+                    1.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    8.0,
+                    0.0
+                ],
+                [
+                    170,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [2-0]】",
+                "COUNT.bin-【next [2-1]】"
+            ],
+            "usedFlag": false
+        },
+        "2-3": {
+            "delay": 60,
+            "nextSection": "2-4",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    15.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    0.9,
+                    0.9,
+                    1.0,
+                    1.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    9.0,
+                    0.0
+                ],
+                [
+                    50,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [2-2]】"
+            ],
+            "usedFlag": false
+        },
+        "2-4": {
+            "delay": 60,
+            "nextSection": "2-5",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    16.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    0.9,
+                    0.9,
+                    1.0,
+                    1.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    10.0,
+                    0.0
+                ],
+                [
+                    50,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [2-3]】"
+            ],
+            "usedFlag": false
+        },
+        "2-5": {
+            "delay": 60,
+            "nextSection": "2-6",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    17.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    0.9,
+                    0.9,
+                    1.0,
+                    1.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    11.0,
+                    0.0
+                ],
+                [
+                    50,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [2-4]】"
+            ],
+            "usedFlag": false
+        },
+        "2-6": {
+            "delay": 60,
+            "nextSection": "2-7",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    18.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    0.9,
+                    0.9,
+                    1.0,
+                    1.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    12.0,
+                    0.0
+                ],
+                [
+                    50,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [2-5]】"
+            ],
+            "usedFlag": false
+        },
+        "2-7": {
+            "delay": 90,
+            "nextSection": "-1--1",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    5.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    2.0,
+                    2.0,
+                    3.0,
+                    3.0,
+                    60.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    60.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    13.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "RACE_START"
+                ],
+                [
+                    90,
+                    "STAGE_BGM"
+                ],
+                [
+                    90,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [2-6]】"
+            ],
+            "usedFlag": false
+        },
+        "3-0": {
+            "delay": 10,
+            "nextSection": "3-1",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    9.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    0.0,
+                    -160.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    0.0,
+                    0.0,
+                    1.0,
+                    1.0,
+                    10.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    10.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-1": {
+            "delay": 600,
+            "nextSection": "3-1",
+            "scriptList": [],
+            "usedList": [
+                "COUNT.bin-【next [3-0]】",
+                "COUNT.bin-【next [3-1]】",
+                "COUNT.bin-【next [3-4]】",
+                "COUNT.bin-【next [3-7]】",
+                "COUNT.bin-【next [3-10]】",
+                "COUNT.bin-【next [3-11]】",
+                "COUNT.bin-【next [3-12]】"
+            ],
+            "usedFlag": false
+        },
+        "3-2": {
+            "delay": 1,
+            "nextSection": "3-4",
+            "scriptList": [
+                [
+                    0,
+                    "Pos",
+                    -160.0,
+                    -160.0,
+                    0.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-3": {
+            "delay": 1,
+            "nextSection": "3-4",
+            "scriptList": [
+                [
+                    0,
+                    "Pos",
+                    160.0,
+                    -160.0,
+                    0.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-4": {
+            "delay": 10,
+            "nextSection": "3-1",
+            "scriptList": [
+                [
+                    0,
+                    "SET_DRAW_TYPE",
+                    2.0
+                ],
+                [
+                    0,
+                    "Tx",
+                    8.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    0.0,
+                    0.0,
+                    1.0,
+                    1.0,
+                    10.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    10.0
+                ],
+                [
+                    0,
+                    "ColorALL",
+                    255.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [3-2]】",
+                "COUNT.bin-【next [3-3]】"
+            ],
+            "usedFlag": false
+        },
+        "3-5": {
+            "delay": 1,
+            "nextSection": "3-7",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    10.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    0.0,
+                    -80.0,
+                    0.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-6": {
+            "delay": 1,
+            "nextSection": "3-7",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    11.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    0.0,
+                    -30.0,
+                    0.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-7": {
+            "delay": 10,
+            "nextSection": "3-1",
+            "scriptList": [
+                [
+                    0,
+                    "TxSize",
+                    0.0,
+                    0.0,
+                    1.0,
+                    1.0,
+                    10.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [3-5]】",
+                "COUNT.bin-【next [3-6]】"
+            ],
+            "usedFlag": false
+        },
+        "3-8": {
+            "delay": 1,
+            "nextSection": "3-10",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    12.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    0.0,
+                    50.0,
+                    0.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-9": {
+            "delay": 1,
+            "nextSection": "3-10",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    13.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    0.0,
+                    100.0,
+                    0.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-10": {
+            "delay": 10,
+            "nextSection": "3-1",
+            "scriptList": [
+                [
+                    0,
+                    "TxSize",
+                    0.0,
+                    0.0,
+                    0.8,
+                    0.8,
+                    10.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    10.0
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [3-8]】",
+                "COUNT.bin-【next [3-9]】"
+            ],
+            "usedFlag": false
+        },
+        "3-11": {
+            "delay": 5,
+            "nextSection": "3-1",
+            "scriptList": [
+                [
+                    0,
+                    "To_TxSize",
+                    1.0,
+                    1.0,
+                    5.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-12": {
+            "delay": 5,
+            "nextSection": "3-1",
+            "scriptList": [
+                [
+                    0,
+                    "To_TxSize",
+                    0.8,
+                    0.8,
+                    5.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-13": {
+            "delay": 10,
+            "nextSection": "3-15",
+            "scriptList": [
+                [
+                    0,
+                    "To_TxSize",
+                    2.0,
+                    2.0,
+                    5.0
+                ],
+                [
+                    5,
+                    "To_TxSize",
+                    1.0,
+                    1.0,
+                    5.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-14": {
+            "delay": 10,
+            "nextSection": "3-15",
+            "scriptList": [
+                [
+                    0,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    30.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "3-15": {
+            "delay": 600,
+            "nextSection": "3-15",
+            "scriptList": [],
+            "usedList": [
+                "COUNT.bin-【next [3-13]】",
+                "COUNT.bin-【next [3-14]】",
+                "COUNT.bin-【next [3-15]】"
+            ],
+            "usedFlag": false
+        },
+        "4-0": {
+            "delay": 120,
+            "nextSection": "4-1",
+            "scriptList": [
+                [
+                    60,
+                    "Tx",
+                    4.0
+                ],
+                [
+                    60,
+                    "TxSize",
+                    3.0,
+                    2.5,
+                    2.0,
+                    2.0,
+                    30.0
+                ],
+                [
+                    60,
+                    "Alpha",
+                    0.0,
+                    255.0,
+                    30.0
+                ],
+                [
+                    60,
+                    "PlaySE",
+                    5.0,
+                    0.0
+                ],
+                [
+                    110,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    10.0
+                ]
+            ],
+            "usedList": [],
+            "usedFlag": false
+        },
+        "4-1": {
+            "delay": 90,
+            "nextSection": "-1--1",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    5.0
+                ],
+                [
+                    0,
+                    "TxSize",
+                    2.0,
+                    2.0,
+                    3.0,
+                    3.0,
+                    60.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    60.0
+                ],
+                [
+                    0,
+                    "PlaySE",
+                    6.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "RACE_START"
+                ],
+                [
+                    90,
+                    "End"
+                ]
+            ],
+            "usedList": [
+                "COUNT.bin-【next [4-0]】"
+            ],
+            "usedFlag": false
+        },
+        "5-0": {
+            "delay": 60,
+            "nextSection": "5-1",
+            "scriptList": [
+                [
+                    0,
+                    "Tx",
+                    14.0
+                ],
+                [
+                    0,
+                    "Alpha",
+                    255.0,
+                    255.0,
+                    0.0
+                ],
+                [
+                    0,
+                    "Pos",
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                [
+                    30,
+                    "Alpha",
+                    255.0,
+                    0.0,
+                    30.0
+                ]
+            ],
+            "usedList": [
+                "ボーナス"
+            ],
+            "usedFlag": true
+        },
+        "5-1": {
+            "delay": 600,
+            "nextSection": "5-1",
+            "scriptList": [],
+            "usedList": [
+                "COUNT.bin-【next [5-0]】",
+                "COUNT.bin-【next [5-1]】"
+            ],
+            "usedFlag": true
+        }
+    }
+}

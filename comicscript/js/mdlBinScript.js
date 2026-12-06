@@ -1,4 +1,5 @@
 const mdlBinInfoList = {}
+const COUNT_FILE = "COUNT.bin"
 
 async function readFile(path, type="text") {
     // const cacheName = 'script-cache-v2';
@@ -102,7 +103,7 @@ function makeMdlBinTable(path) {
                 }
                 // Set3DObj
                 if (scriptInfo[1] == "Set3DObj" && index == 2) {
-                    if (Number(script) != -1) {
+                    if (Number(script) >= 0 && Number(script) < mdlBinInfo["smfList"].length) {
                         cell.classList.add("cmd-param");
                         cell.classList.add("cmd-property");
                         cell.dataset.title = mdlBinInfo["smfList"][Number(script)];
@@ -110,15 +111,19 @@ function makeMdlBinTable(path) {
                 }
                 // Tx
                 else if (scriptInfo[1] == "Tx" && index == 2) {
-                    cell.classList.add("cmd-param");
-                    cell.classList.add("cmd-property");
-                    cell.dataset.title = mdlBinInfo["imgList"][Number(script)];
+                    if (Number(script) >= 0 && Number(script) < mdlBinInfo["imgList"].length) {
+                        cell.classList.add("cmd-param");
+                        cell.classList.add("cmd-property");
+                        cell.dataset.title = mdlBinInfo["imgList"][Number(script)];
+                    }
                 }
                 // PlaySE
                 else if (scriptInfo[1] == "PlaySE" && index == 2) {
-                    cell.classList.add("cmd-param");
-                    cell.classList.add("cmd-property");
-                    cell.dataset.title = mdlBinInfo["wavList"][Number(script)];
+                    if (Number(script) >= 0 && Number(script) < mdlBinInfo["wavList"].length) {
+                        cell.classList.add("cmd-param");
+                        cell.classList.add("cmd-property");
+                        cell.dataset.title = mdlBinInfo["wavList"][Number(script)];
+                    }
                 }
 
                 if (!mdlBinInfo["data"][key]["usedFlag"]) {

@@ -3,6 +3,7 @@ import sys
 import configparser
 import traceback
 import struct
+from pathlib import Path
 import json
 
 config = configparser.ConfigParser()
@@ -37,6 +38,10 @@ lsBtlScript = {
     "RAIL022": 3, # 二人バトル京津線
 }
 
+START_COUNT = "StartCount"
+KEISUKE_COUNT = "KEISUKE_COUNT"
+USO_COUNT = "USO_COUNT"
+SHOW_GOAL = "ShowGoal"
 TRACK_BOMB = "TRACK_BOMB"
 N_ADD_OBJ = "N_ADD_OBJ"
 N_CHANGE_ANIME = "N_CHANGE_ANIME"
@@ -49,6 +54,10 @@ TRAIN_ANIME_CHANGE = "TRAIN_ANIME_CHANGE"
 AMB_ANIME = "AMB_ANIME"
 
 MDLBIN_COMICSCRIPT = [
+    START_COUNT,
+    KEISUKE_COUNT,
+    USO_COUNT,
+    SHOW_GOAL,
     TRACK_BOMB,
     N_ADD_OBJ,
     N_CHANGE_ANIME,
@@ -203,6 +212,26 @@ def setMdlBinInfoByComicScript(comicCmdList, comicScriptFile, game, baseBinList,
                 section = "0-25"
         else:
             return
+    elif comicCmdList[0] == START_COUNT:
+        fileIndex = -1
+        binSectionList = binScriptSectionList[fileIndex]
+        binFileName = baseBinList[fileIndex]
+        section = "0-0"
+    elif comicCmdList[0] == SHOW_GOAL:
+        fileIndex = -1
+        binSectionList = binScriptSectionList[fileIndex]
+        binFileName = baseBinList[fileIndex]
+        section = "1-0"
+    elif comicCmdList[0] == KEISUKE_COUNT:
+        fileIndex = -1
+        binSectionList = binScriptSectionList[fileIndex]
+        binFileName = baseBinList[fileIndex]
+        section = "2-0"
+    elif comicCmdList[0] == USO_COUNT:
+        fileIndex = -1
+        binSectionList = binScriptSectionList[fileIndex]
+        binFileName = baseBinList[fileIndex]
+        section = "4-0"
     # N_ADD_OBJ
     elif comicCmdList[0] == N_ADD_OBJ:
         fileIndex = int(comicCmdList[2])
@@ -286,12 +315,14 @@ def readScript(script, game, railDecryptFile):
             if btlScriptNum != "":
                 btlScript = "BTL_{:02d}.bin".format(btlScriptNum)
                 baseBinList.append(btlScript)
+            baseBinList.append("COUNT.bin")
         # OP_ANIME.bin
         else:
             baseBinList.append("SCENE3DOBJ.bin")
             baseBinList.append(os.path.basename(script))
     else:
         baseBinList = railDecryptFile.baseBinList
+        baseBinList.append("COUNT.bin")
 
     binScriptSectionList = []
     for binScript in baseBinList:
@@ -497,6 +528,29 @@ def readScript(script, game, railDecryptFile):
 
     return allBinScriptPathList
 
+def setCountBinUsedList():
+    gameList = [
+        "LS",
+        "BS",
+        "CS",
+        "RS",
+    ]
+    for game in gameList:
+        mdlBinInfo = searchMdlBinInfo(game, "COUNT.bin")
+        mdlBinInfo["data"]["1-1"]["usedList"].append("自走不能")
+        if game in ["LS", "BS"]:
+            mdlBinInfo["data"]["3-0"]["usedList"].append("Pauseメニューの[PAUSE]")
+            mdlBinInfo["data"]["3-5"]["usedList"].append("バトルに戻るの配置[英語]")
+            mdlBinInfo["data"]["3-6"]["usedList"].append("バトルをやめるの配置[英語]")
+            mdlBinInfo["data"]["3-8"]["usedList"].append("バトルに戻るの配置[日本語]")
+            mdlBinInfo["data"]["3-9"]["usedList"].append("バトルをやめるの配置[日本語]")
+            mdlBinInfo["data"]["3-11"]["usedList"].append("Pauseメニューで選択された")
+            mdlBinInfo["data"]["3-12"]["usedList"].append("Pauseメニューで選択されてない")
+            mdlBinInfo["data"]["3-13"]["usedList"].append("Pauseメニューでボタン押下")
+            mdlBinInfo["data"]["3-14"]["usedList"].append("Pauseメニューを消す")
+        if game in ["BS", "CS", "RS"]:
+            mdlBinInfo["data"]["5-0"]["usedList"].append("ボーナス")
+
 def setMdlBinUsedInfo(allBinScriptPathList):
     global mdlBinInfoList
 
@@ -521,6 +575,10 @@ def setMdlBinUsedInfo(allBinScriptPathList):
                     headerInfo = scriptDataInfo[0]
                     nextSection = "{}-{}".format(headerInfo[1], headerInfo[2])
                     nextSectionDesc = "{}-【next [{}]】".format(os.path.basename(binFilePath), section)
+                    if nextSection not in mdlBinInfo["data"]:
+                        print("NEXTなし", nextSection, os.path.basename(binFilePath))
+                        continue
+
                     if nextSectionDesc not in mdlBinInfo["data"][nextSection]["usedList"]:
                         mdlBinInfo["data"][nextSection]["usedList"].append(nextSectionDesc)
 
@@ -563,8 +621,17 @@ for game in gameList:
         readBinScriptPathList = readRailScript(os.path.join(gamePath, file), game)
         allBinScriptPathList.extend(readBinScriptPathList)
 
+setCountBinUsedList()
 setMdlBinUsedInfo(list(set(allBinScriptPathList)))
 for mdlBinInfo in mdlBinInfoList:
     os.makedirs(os.path.dirname(mdlBinInfo["binName"]), exist_ok=True)
     with open("{}.json".format(os.path.splitext(mdlBinInfo["binName"])[0]), "w", encoding="utf-8") as w:
         json.dump(mdlBinInfo, w, ensure_ascii=False, indent=4)
+
+allReadedPath = [Path(p) for p in dict.fromkeys(allBinScriptPathList)]
+for game in gameList[0:2]:
+    gamePath = "{0}/{1}/bin".format(binPath, game)
+    for file in os.listdir(gamePath):
+        path = Path(os.path.join(gamePath, file))
+        if path not in allReadedPath:
+            print(path)

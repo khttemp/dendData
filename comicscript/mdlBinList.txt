@@ -5,15 +5,18 @@ LS/BTL_03.json
 LS/BTL_04.json
 LS/BTL_05.json
 LS/BTL_06.json
+LS/COUNT.json
 LS/OP_ANIME.json
 LS/SCENE3DOBJ.json
 -
 BS/BASE_OBJ.json
+BS/COUNT.json
 BS/HK_OBJ.json
 BS/KIN_OBJ.json
 BS/OP_OBJ.json
 -
 CS/BASE_OBJ.json
+CS/COUNT.json
 CS/HQ_KB.json
 CS/HQ_TK.json
 CS/KIN_NARA.json
@@ -22,6 +25,7 @@ CS/OP_OBJ_D3.json
 CS/SIN_TETSU.json
 -
 RS/BASE_OBJ.json
+RS/COUNT.json
 RS/KQ_HONSEN.json
 RS/MEI.json
 RS/TOBU.json
