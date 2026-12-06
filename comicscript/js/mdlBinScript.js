@@ -31,11 +31,14 @@ async function processMdlBinList() {
                             .map(path => path.trim())
                             .filter(path => path !== "");
         for (const path of allMdlBinPathList) {
+            let optionPath = path;
             if (path != "-") {
                 const jsonContent = await readFile("./mdlBin/" + path, "json");
-                mdlBinInfoList[path] = jsonContent;
+                const dotIndex = path.lastIndexOf(".");
+                optionPath = path.slice(0, dotIndex) + ".bin";
+                mdlBinInfoList[optionPath] = jsonContent;
             }
-            makeMdlBinOption(path)
+            makeMdlBinOption(optionPath)
         }
     } catch (error) {
         writeError(error.stack);
