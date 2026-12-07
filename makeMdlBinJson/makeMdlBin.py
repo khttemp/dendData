@@ -472,7 +472,7 @@ def readScript(script, game, railDecryptFile):
                     else:
                         mdlBinInfo = searchMdlBinInfo(game, binFileName)
                         if mdlBinInfo is not None:
-                            rail = "RAIL_NO.{}_{}-【ANIME [{}]】".format(railNo, railPos, section)
+                            rail = "{}, RAIL_NO.{}_{}-【ANIME [{}]】".format(os.path.basename(script), railNo, railPos, section)
                             if rail not in mdlBinInfo["data"][section]["usedList"]:
                                 mdlBinInfo["data"][section]["usedList"].append(rail)
                         else:
@@ -515,7 +515,7 @@ def readScript(script, game, railDecryptFile):
                     else:
                         mdlBinInfo = searchMdlBinInfo(game, binFileName)
                         if mdlBinInfo is not None:
-                            rail = "RAIL_NO.{}_{}-【ANIME [{}]】".format(railNo, railPos, section)
+                            rail = "{}, RAIL_NO.{}_{}-【ANIME [{}]】".format(os.path.basename(script), railNo, railPos, section)
                             if rail not in mdlBinInfo["data"][section]["usedList"]:
                                 mdlBinInfo["data"][section]["usedList"].append(rail)
                         else:
