@@ -1748,8 +1748,10 @@
                     0.0
                 ]
             ],
-            "usedList": [],
-            "usedFlag": false
+            "usedList": [
+                "RAIL_NO.2183_0-【ANIME [3-6]】"
+            ],
+            "usedFlag": true
         },
         "3-7": {
             "delay": 1,
@@ -1770,7 +1772,7 @@
                 "TOBU.bin-【next [3-6]】",
                 "TOBU.bin-【next [3-7]】"
             ],
-            "usedFlag": false
+            "usedFlag": true
         },
         "3-8": {
             "delay": 1,

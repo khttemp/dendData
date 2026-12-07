@@ -477,27 +477,28 @@ def readScript(script, game, railDecryptFile):
                                 mdlBinInfo["data"][section]["usedList"].append(rail)
                         else:
                             print("[WARNING] LS RailNo add Fail...")
-        elif game == "BS":
-            fileIndex = 0
-            binSectionList = binScriptSectionList[fileIndex]
-            binFileName = baseBinList[fileIndex]
+        else:
+            if game == "BS":
+                fileIndex = 0
+                binSectionList = binScriptSectionList[fileIndex]
+                binFileName = baseBinList[fileIndex]
 
-            for smfInfo in railDecryptFile.smfList:
-                smfName = smfInfo[0]
-                tempList = smfInfo[-1]
-                if len(tempList) > 0:
-                    for tempInfo in tempList:
-                        section = "{}-{}".format(tempInfo[1], tempInfo[2])
-                        if section not in binSectionList:
-                            print("[WARNING] section:{}, {}".format(section, binFileName))
-                        else:
-                            mdlBinInfo = searchMdlBinInfo(game, binFileName)
-                            if mdlBinInfo is not None:
-                                smf = "SMF[{}]-【ANIME [{}]】".format(smfName, section)
-                                if smf not in mdlBinInfo["data"][section]["usedList"]:
-                                    mdlBinInfo["data"][section]["usedList"].append(smf)
+                for smfInfo in railDecryptFile.smfList:
+                    smfName = smfInfo[0]
+                    tempList = smfInfo[-1]
+                    if len(tempList) > 0:
+                        for tempInfo in tempList:
+                            section = "{}-{}".format(tempInfo[1], tempInfo[2])
+                            if section not in binSectionList:
+                                print("[WARNING] section:{}, {}".format(section, binFileName))
                             else:
-                                print("[WARNING] BS SMF add Fail...")
+                                mdlBinInfo = searchMdlBinInfo(game, binFileName)
+                                if mdlBinInfo is not None:
+                                    smf = "SMF[{}]-【ANIME [{}]】".format(smfName, section)
+                                    if smf not in mdlBinInfo["data"][section]["usedList"]:
+                                        mdlBinInfo["data"][section]["usedList"].append(smf)
+                                else:
+                                    print("[WARNING] BS SMF add Fail...")
             
             for else3Info in railDecryptFile.else3List:
                 railNo = else3Info[0]
